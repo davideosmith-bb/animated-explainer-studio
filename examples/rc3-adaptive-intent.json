@@ -1,0 +1,8 @@
+{
+  "version": "intent-1", "title": "Knowledge into value", "audience_outcome": "Understand that knowledge requires judgement and execution to create value.", "treatment": "Illustrated valley; gold light signifies selected knowledge.",
+  "beats": [{"id": "abundance", "meaning": "Knowledge is abundant"}, {"id": "selection", "meaning": "Judgement selects useful knowledge"}, {"id": "value", "meaning": "Execution creates value"}],
+  "outputs": [
+    {"id": "wide", "format": "16:9 MP4", "shots": [{"id": "w1", "beats": ["abundance", "selection"], "direction": "Wide tracking shot across illuminated valley; reveal lantern", "method": "custom-code", "duration_seconds": 8}, {"id": "w2", "beats": ["value"], "direction": "Pull back as town illuminates", "method": "hybrid", "duration_seconds": 4}]},
+    {"id": "tall", "format": "9:16 MP4", "shots": [{"id": "p1", "beats": ["abundance"], "direction": "Vertical descent through falling light", "method": "host-native", "duration_seconds": 4}, {"id": "p2", "beats": ["selection"], "direction": "Close-up of lantern selecting light", "method": "custom-code", "duration_seconds": 4}, {"id": "p3", "beats": ["value"], "direction": "Over-shoulder view of town lighting up", "method": "packaged", "duration_seconds": 4}]}
+  ], "note": "Illustrative routing plan only; not a rendered production or verified host capability."
+}

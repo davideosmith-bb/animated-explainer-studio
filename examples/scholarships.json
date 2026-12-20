@@ -1,0 +1,8 @@
+{
+  "series": "SCHOLARSHIP FILES",
+  "title": "WHO GETS SHORTLISTED?",
+  "steps": [["Applications received",100],["Complete applications",72],["Meet eligibility rules",48],["Shortlisted for interview",12]],
+  "source": "ILLUSTRATIVE DATA  /  FICTIONAL INTAKE",
+  "unit": "APPLICATIONS",
+  "finding": "{final} in {total} reach the interview shortlist."
+}

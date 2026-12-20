@@ -1,0 +1,128 @@
+[
+  {
+    "id": "VS-001",
+    "name": "Cyberpunk Editorial",
+    "reference": null,
+    "profile": "profiles/VS-001.md",
+    "status": "user-liked still; motion untested"
+  },
+  {
+    "id": "VS-002",
+    "name": "Miniature Diorama",
+    "reference": null,
+    "profile": "profiles/VS-002.md",
+    "status": "user-liked still; motion untested"
+  },
+  {
+    "id": "VS-003",
+    "name": "Editorial Explainer",
+    "reference": null,
+    "profile": "profiles/VS-003.md",
+    "status": "user-liked still; motion untested"
+  },
+  {
+    "id": "VS-004",
+    "name": "Film Noir Documentary",
+    "reference": null,
+    "profile": "profiles/VS-004.md",
+    "status": "user-liked still; motion untested"
+  },
+  {
+    "id": "VS-005",
+    "name": "Layered Paper Diorama",
+    "reference": null,
+    "profile": "profiles/VS-005.md",
+    "status": "informed by comparative samples; not selected for that film"
+  },
+  {
+    "id": "VS-006",
+    "name": "Painterly Storybook",
+    "reference": null,
+    "profile": "profiles/VS-006.md",
+    "status": "informed by comparative samples; not selected for that film"
+  },
+  {
+    "id": "VS-007",
+    "name": "Cinematic Illustrated",
+    "reference": null,
+    "profile": "profiles/VS-007.md",
+    "status": "informed by comparative samples; VS-007 treatment user-favoured in one film, not universal approval"
+  },
+  {
+    "id": "VS-008",
+    "name": "Investigative Photographic Collage",
+    "reference": null,
+    "profile": "profiles/VS-008.md",
+    "status": "proposed written profile; not rendered or approved"
+  },
+  {
+    "id": "VS-009",
+    "name": "Afrofuturist Editorial",
+    "reference": null,
+    "profile": "profiles/VS-009.md",
+    "status": "proposed written profile; not rendered or approved"
+  },
+  {
+    "id": "VS-010",
+    "name": "Art Deco Editorial",
+    "reference": null,
+    "profile": "profiles/VS-010.md",
+    "status": "proposed written profile; not rendered or approved"
+  },
+  {
+    "id": "VS-011",
+    "name": "Retrofuturist Technical",
+    "reference": null,
+    "profile": "profiles/VS-011.md",
+    "status": "proposed written profile; not rendered or approved"
+  },
+  {
+    "id": "VS-012",
+    "name": "Ink and Silhouette",
+    "reference": null,
+    "profile": "profiles/VS-012.md",
+    "status": "proposed written profile; not rendered or approved"
+  },
+  {
+    "id": "VS-013",
+    "name": "Sculpted Clay Miniature",
+    "reference": null,
+    "profile": "profiles/VS-013.md",
+    "status": "proposed written profile; not rendered or approved"
+  },
+  {
+    "id": "VS-014",
+    "name": "Anime-informed Editorial",
+    "reference": null,
+    "profile": "profiles/VS-014.md",
+    "status": "proposed written profile; not rendered or approved"
+  },
+  {
+    "id": "VS-004a",
+    "name": "Classic Noir Documentary",
+    "reference": null,
+    "profile": "profiles/VS-004a.md",
+    "status": "proposed written profile; not rendered or approved"
+  },
+  {
+    "id": "VS-004b",
+    "name": "Caribbean Noir Documentary",
+    "reference": null,
+    "profile": "profiles/VS-004b.md",
+    "status": "proposed written profile; not rendered or approved"
+  },
+  {
+    "id": "VS-004c",
+    "name": "Neo-Noir Editorial",
+    "reference": null,
+    "profile": "profiles/VS-004c.md",
+    "status": "proposed written profile; not rendered or approved"
+  },
+  {
+    "id": "VS-015",
+    "name": "Editorial Data Collage",
+    "reference": null,
+    "profile": "profiles/VS-015.md",
+    "status": "Portrait funnel motion study only. Creative approval pending."
+  }
+]

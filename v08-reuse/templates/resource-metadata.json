@@ -1,0 +1,17 @@
+{
+  "category": "engine",
+  "scope": "shared",
+  "title": "REPLACE",
+  "description": "REPLACE: capability and limitations",
+  "provenance": "REPLACE: source project/version/hash, author and extraction details",
+  "rights": "REPLACE: licence and permission evidence",
+  "entrypoint": "component.py",
+  "host": "REPLACE",
+  "harness": "0.8.0-rc2",
+  "status": "draft",
+  "tags": [
+    "camera"
+  ],
+  "dependencies": [],
+  "qa": {}
+}

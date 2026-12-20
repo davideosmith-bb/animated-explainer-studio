@@ -1,0 +1,1 @@
+{"task":"REPLACE","scope":"REPLACE","deterministic":false,"dependency_boundary":"REPLACE: complete dependency contract; do not mark deterministic until verified","environment":{"python":"REPLACE","renderer":"REPLACE","encoder":"REPLACE"},"parameters":{"format":"REPLACE","resolution":"REPLACE","seed":"REPLACE"}}

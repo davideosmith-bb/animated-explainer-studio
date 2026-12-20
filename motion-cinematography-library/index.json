@@ -1,0 +1,209 @@
+[
+  {
+    "id": "MC-001",
+    "name": "Hand-drawn frame animation",
+    "family": "Animation traditions",
+    "profile": "techniques/MC-001.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-002",
+    "name": "Multiplane parallax",
+    "family": "Spatial camera",
+    "profile": "techniques/MC-002.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-003",
+    "name": "Silhouette animation",
+    "family": "Animation traditions",
+    "profile": "techniques/MC-003.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-004",
+    "name": "Stop-motion-inspired timing",
+    "family": "Animation traditions",
+    "profile": "techniques/MC-004.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-005",
+    "name": "Clay / sculptural morph",
+    "family": "Animation traditions",
+    "profile": "techniques/MC-005.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-006",
+    "name": "Rotoscoping",
+    "family": "Animation traditions",
+    "profile": "techniques/MC-006.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-007",
+    "name": "Cutout / collage rigs",
+    "family": "Animation traditions",
+    "profile": "techniques/MC-007.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-008",
+    "name": "Anticipation, action, settle",
+    "family": "Motion grammar",
+    "profile": "techniques/MC-008.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-009",
+    "name": "Secondary motion and texture",
+    "family": "Motion grammar",
+    "profile": "techniques/MC-009.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-010",
+    "name": "Selective focus and depth of field",
+    "family": "Optics",
+    "profile": "techniques/MC-010.md",
+    "evidence": "synthetic demo encoded, fully decoded, sampled frame inspected; production applicability unverified",
+    "demo": "demos/focus.mp4"
+  },
+  {
+    "id": "MC-011",
+    "name": "Rack focus",
+    "family": "Optics",
+    "profile": "techniques/MC-011.md",
+    "evidence": "synthetic demo encoded, fully decoded, sampled frame inspected; production applicability unverified",
+    "demo": "demos/focus.mp4"
+  },
+  {
+    "id": "MC-012",
+    "name": "Environmental defocus to abstraction",
+    "family": "Optics",
+    "profile": "techniques/MC-012.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-013",
+    "name": "Motivated directional and atmospheric light",
+    "family": "Lighting",
+    "profile": "techniques/MC-013.md",
+    "evidence": "synthetic demo encoded, fully decoded, sampled frame inspected; production applicability unverified",
+    "demo": "demos/lighting.mp4"
+  },
+  {
+    "id": "MC-014",
+    "name": "Progressive illumination",
+    "family": "Lighting",
+    "profile": "techniques/MC-014.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-015",
+    "name": "Investigative montage",
+    "family": "Editing",
+    "profile": "techniques/MC-015.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-016",
+    "name": "Kinetic typography",
+    "family": "Editorial animation",
+    "profile": "techniques/MC-016.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-017",
+    "name": "Camera push, pull and track",
+    "family": "Spatial camera",
+    "profile": "techniques/MC-017.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-018",
+    "name": "Persistent visual world",
+    "family": "Spatial camera",
+    "profile": "techniques/MC-018.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-019",
+    "name": "Semantic protagonist / motif transformation",
+    "family": "Transformation",
+    "profile": "techniques/MC-019.md",
+    "evidence": "synthetic demo encoded, fully decoded, sampled frame inspected; production applicability unverified",
+    "demo": "demos/motif.mp4"
+  },
+  {
+    "id": "MC-020",
+    "name": "Match cuts and bookending",
+    "family": "Editing",
+    "profile": "techniques/MC-020.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-021",
+    "name": "Data and diagram reveal",
+    "family": "Editorial animation",
+    "profile": "techniques/MC-021.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-022",
+    "name": "Geographic travel and arrival",
+    "family": "Editorial animation",
+    "profile": "techniques/MC-022.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-023",
+    "name": "3D / virtual miniature camera",
+    "family": "Spatial camera",
+    "profile": "techniques/MC-023.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-024",
+    "name": "J-cut and L-cut",
+    "family": "Editing",
+    "profile": "techniques/MC-024.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-025",
+    "name": "Rhythm and purposeful holds",
+    "family": "Editing",
+    "profile": "techniques/MC-025.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-026",
+    "name": "Chiaroscuro and selective colour",
+    "family": "Lighting",
+    "profile": "techniques/MC-026.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-027",
+    "name": "Frame-by-frame and pose-led anime motion",
+    "family": "Animation traditions",
+    "profile": "techniques/MC-027.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-028",
+    "name": "Generative shot commissioning",
+    "family": "Hybrid production",
+    "profile": "techniques/MC-028.md",
+    "evidence": "written guidance; implementation must be tested"
+  },
+  {
+    "id": "MC-029",
+    "name": "Thematic progress indicator",
+    "family": "Timing",
+    "profile": "techniques/MC-029.md",
+    "evidence": "Reconstructed timing helper with local tests"
+  }
+]

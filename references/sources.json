@@ -1,0 +1,88 @@
+{
+  "version": "0.1",
+  "date": "2026-12-11",
+  "sources": [
+    {
+      "id": "GSU",
+      "filename": "Film_Aesthetics__all_materials_.zip",
+      "title": "Film Aesthetics FLME 1010, Thomas Anderson and Elizabeth Lathrop, Georgia State University",
+      "sha256": "1859ac3f9d35ea67d8a64a9751ff27704f591282a88231a5527a75c17be1dfa8",
+      "bytes": 6530236,
+      "rights": "Previously identified public listing CC BY 4.0; embedded media and third-party rights not audited",
+      "location": "https://oer.galileo.usg.edu/arts-ancillary/3/; modules 1–8, 10 selectively inspected; remaining modules and assessments inventoried only. GSUxx refers to MODULE xx 2017.docx inside module archive."
+    },
+    {
+      "id": "MP",
+      "filename": "Moving-Pictures-1796918849.epub",
+      "title": "Moving Pictures: An Introduction to Cinema, Russell Leigh Sharman (2020)",
+      "sha256": "cac081ac5a670c633e4021be0bd119fa7523e25db9d98ce139b90c96b8375abb",
+      "bytes": 20225849,
+      "rights": "CC BY-NC-SA 4.0 except where noted; explicit EPUB copyright page. Use as research reference, do not redistribute adaptations commercially.",
+      "location": "https://uark.pressbooks.pub/movingpictures/; MPxx = chapter-xxx in EPUB. Chapters 2–7 headings and relevant passages inspected; linked videos unavailable."
+    },
+    {
+      "id": "PX-CAM",
+      "filename": "ED+GUIDE_+VIRTUAL+CAMERAS+-+LESSON+1.pdf",
+      "title": "Pixar in a Box — VIRTUAL CAMERAS first lesson educator guide",
+      "sha256": "2cd98cbdcd25f40b495114679c7f59853828c573109662aebc728f47056dd98d",
+      "bytes": 186016,
+      "rights": "No blanket redistribution permission verified; reference only; no original text/images included",
+      "location": "Uploaded PDF; 13 pp; 2,5,7,9,11–12; accompanying videos/interactive exercises not inspected"
+    },
+    {
+      "id": "PX-ENV",
+      "filename": "ED+GUIDE_+ENVIRONMENT+MODELING+-+LESSON+1.pdf",
+      "title": "Pixar in a Box — ENVIRONMENT MODELING first lesson educator guide",
+      "sha256": "39176384cfa2169d3dd500ba57b9a893b01ff9d4ce2e2d9fca9175566fdc8a0a",
+      "bytes": 171446,
+      "rights": "No blanket redistribution permission verified; reference only; no original text/images included",
+      "location": "Uploaded PDF; 13 pp; 11–12; accompanying videos/interactive exercises not inspected"
+    },
+    {
+      "id": "PX-PAT",
+      "filename": "ED+GUIDE_+PATTERNS+-+LESSON+1.pdf",
+      "title": "Pixar in a Box — PATTERNS first lesson educator guide",
+      "sha256": "ac5adbebfbf8185205ee4aa87fd27bf226bbdac1ec0b78128b11db12e4cf62df",
+      "bytes": 273749,
+      "rights": "No blanket redistribution permission verified; reference only; no original text/images included",
+      "location": "Uploaded PDF; 12 pp; 2–3,7,9; accompanying videos/interactive exercises not inspected"
+    },
+    {
+      "id": "PX-EFF",
+      "filename": "ED+GUIDE_+EFFECTS+LESSON+1.pdf",
+      "title": "Pixar in a Box — EFFECTS first lesson educator guide",
+      "sha256": "9ed4cea96aedb7d5b45e87eca295a17523e04f811df89da4ef52eb3952dbceb1",
+      "bytes": 148127,
+      "rights": "No blanket redistribution permission verified; reference only; no original text/images included",
+      "location": "Uploaded PDF; 13 pp; 2–3,6,10–11; accompanying videos/interactive exercises not inspected"
+    },
+    {
+      "id": "PX-COL",
+      "filename": "ED+GUIDE_+COLOR+SCIENCE+-+LESSON+1.pdf",
+      "title": "Pixar in a Box — COLOR SCIENCE first lesson educator guide",
+      "sha256": "f7c16ce6d89da5db803b0cb24965e71b531992c544c1c11cc3c461db16aecc2c",
+      "bytes": 166160,
+      "rights": "No blanket redistribution permission verified; reference only; no original text/images included",
+      "location": "Uploaded PDF; 13 pp; 9,11–12; accompanying videos/interactive exercises not inspected"
+    },
+    {
+      "id": "PX-STG",
+      "filename": "ED+GUIDE_+SETS&STAGING+-+LESSON+1.pdf",
+      "title": "Pixar in a Box — SETS&STAGING first lesson educator guide",
+      "sha256": "5cd6c5465f801cf2b92b126f0e7bff28cb1c23ede89388d17cf273d86d567cf9",
+      "bytes": 172301,
+      "rights": "No blanket redistribution permission verified; reference only; no original text/images included",
+      "location": "Uploaded PDF; 15 pp; 2–3,5,9; accompanying videos/interactive exercises not inspected"
+    },
+    {
+      "id": "PX-ANI",
+      "filename": "ED+GUIDE_+ANIMATION+LESSON+1.pdf",
+      "title": "Pixar in a Box — ANIMATION first lesson educator guide",
+      "sha256": "795f0271139729b2988d0d5083a628da0ba96f21b717053953114d4ebd6c9203",
+      "bytes": 258175,
+      "rights": "No blanket redistribution permission verified; reference only; no original text/images included",
+      "location": "Uploaded PDF; 13 pp; 2,5,7–10; accompanying videos/interactive exercises not inspected"
+    }
+  ],
+  "note": "Historical source register from Director v0.2; original educational works not redistributed. Prior inspection was selective. No licence clearance for commercial redistribution of adaptations."
+}

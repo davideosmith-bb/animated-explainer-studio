@@ -1,0 +1,660 @@
+{
+  "version": "0.6",
+  "title": "Evidence travels with a decision",
+  "audience_outcome": "Recognise that a decision needs traceable evidence",
+  "storytelling_mode": "visual-led",
+  "treatment": "Synthetic editorial diagram with progressive reveal; not approved art direction",
+  "sources": [
+    "Synthetic fixture, no empirical claims"
+  ],
+  "assets": [],
+  "beats": [
+    {
+      "id": "claim",
+      "inference": "An isolated decision lacks its supporting evidence",
+      "review_question": "What is missing?"
+    },
+    {
+      "id": "trace",
+      "inference": "Connecting the decision to evidence makes it traceable",
+      "review_question": "What relationship changed?"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "landscape",
+      "format": "png",
+      "width": 960,
+      "height": 540,
+      "compositions": [
+        {
+          "beat": "claim",
+          "background": "#152B35",
+          "seconds": 3,
+          "elements": [
+            {
+              "kind": "text",
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.13
+              ],
+              "text": "Decision record",
+              "font": 0.065,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.08,
+                0.34,
+                0.33,
+                0.3
+              ],
+              "color": "#345D70",
+              "reveal": 0
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.12,
+                0.44,
+                0.27,
+                0.12
+              ],
+              "text": "Decision",
+              "font": 0.055,
+              "color": "#F5F3E8"
+            }
+          ]
+        },
+        {
+          "beat": "trace",
+          "background": "#152B35",
+          "seconds": 3,
+          "elements": [
+            {
+              "kind": "text",
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.13
+              ],
+              "text": "Decision record",
+              "font": 0.065,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.08,
+                0.34,
+                0.33,
+                0.3
+              ],
+              "color": "#345D70",
+              "reveal": 0
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.12,
+                0.44,
+                0.27,
+                0.12
+              ],
+              "text": "Decision",
+              "font": 0.055,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.41,
+                0.48,
+                0.18,
+                0.035
+              ],
+              "color": "#E8B85A",
+              "reveal": 0.5
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.59,
+                0.34,
+                0.33,
+                0.3
+              ],
+              "color": "#286A59",
+              "reveal": 1
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.63,
+                0.44,
+                0.27,
+                0.12
+              ],
+              "text": "Evidence",
+              "font": 0.055,
+              "color": "#F5F3E8",
+              "reveal": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portrait",
+      "format": "png",
+      "width": 540,
+      "height": 960,
+      "compositions": [
+        {
+          "beat": "claim",
+          "background": "#152B35",
+          "seconds": 3,
+          "elements": [
+            {
+              "kind": "text",
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.13
+              ],
+              "text": "Decision record",
+              "font": 0.065,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.12,
+                0.28,
+                0.76,
+                0.18
+              ],
+              "color": "#345D70",
+              "reveal": 0
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.2,
+                0.33,
+                0.6,
+                0.09
+              ],
+              "text": "Decision",
+              "font": 0.055,
+              "color": "#F5F3E8"
+            }
+          ]
+        },
+        {
+          "beat": "trace",
+          "background": "#152B35",
+          "seconds": 3,
+          "elements": [
+            {
+              "kind": "text",
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.13
+              ],
+              "text": "Decision record",
+              "font": 0.065,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.12,
+                0.28,
+                0.76,
+                0.18
+              ],
+              "color": "#345D70",
+              "reveal": 0
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.2,
+                0.33,
+                0.6,
+                0.09
+              ],
+              "text": "Decision",
+              "font": 0.055,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.48,
+                0.46,
+                0.04,
+                0.19
+              ],
+              "color": "#E8B85A",
+              "reveal": 0.5
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.12,
+                0.65,
+                0.76,
+                0.18
+              ],
+              "color": "#286A59",
+              "reveal": 1
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.2,
+                0.7,
+                0.6,
+                0.09
+              ],
+              "text": "Evidence",
+              "font": 0.055,
+              "color": "#F5F3E8",
+              "reveal": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "square",
+      "format": "png",
+      "width": 720,
+      "height": 720,
+      "compositions": [
+        {
+          "beat": "claim",
+          "background": "#152B35",
+          "seconds": 3,
+          "elements": [
+            {
+              "kind": "text",
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.13
+              ],
+              "text": "Decision record",
+              "font": 0.065,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.08,
+                0.34,
+                0.33,
+                0.3
+              ],
+              "color": "#345D70",
+              "reveal": 0
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.12,
+                0.44,
+                0.27,
+                0.12
+              ],
+              "text": "Decision",
+              "font": 0.055,
+              "color": "#F5F3E8"
+            }
+          ]
+        },
+        {
+          "beat": "trace",
+          "background": "#152B35",
+          "seconds": 3,
+          "elements": [
+            {
+              "kind": "text",
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.13
+              ],
+              "text": "Decision record",
+              "font": 0.065,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.08,
+                0.34,
+                0.33,
+                0.3
+              ],
+              "color": "#345D70",
+              "reveal": 0
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.12,
+                0.44,
+                0.27,
+                0.12
+              ],
+              "text": "Decision",
+              "font": 0.055,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.41,
+                0.48,
+                0.18,
+                0.035
+              ],
+              "color": "#E8B85A",
+              "reveal": 0.5
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.59,
+                0.34,
+                0.33,
+                0.3
+              ],
+              "color": "#286A59",
+              "reveal": 1
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.63,
+                0.44,
+                0.27,
+                0.12
+              ],
+              "text": "Evidence",
+              "font": 0.055,
+              "color": "#F5F3E8",
+              "reveal": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deck",
+      "format": "pptx",
+      "width": 960,
+      "height": 540,
+      "compositions": [
+        {
+          "beat": "claim",
+          "background": "#152B35",
+          "seconds": 3,
+          "elements": [
+            {
+              "kind": "text",
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.13
+              ],
+              "text": "Decision record",
+              "font": 0.065,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.08,
+                0.34,
+                0.33,
+                0.3
+              ],
+              "color": "#345D70",
+              "reveal": 0
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.12,
+                0.44,
+                0.27,
+                0.12
+              ],
+              "text": "Decision",
+              "font": 0.055,
+              "color": "#F5F3E8"
+            }
+          ]
+        },
+        {
+          "beat": "trace",
+          "background": "#152B35",
+          "seconds": 3,
+          "elements": [
+            {
+              "kind": "text",
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.13
+              ],
+              "text": "Decision record",
+              "font": 0.065,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.08,
+                0.34,
+                0.33,
+                0.3
+              ],
+              "color": "#345D70",
+              "reveal": 0
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.12,
+                0.44,
+                0.27,
+                0.12
+              ],
+              "text": "Decision",
+              "font": 0.055,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.41,
+                0.48,
+                0.18,
+                0.035
+              ],
+              "color": "#E8B85A",
+              "reveal": 0.5
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.59,
+                0.34,
+                0.33,
+                0.3
+              ],
+              "color": "#286A59",
+              "reveal": 1
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.63,
+                0.44,
+                0.27,
+                0.12
+              ],
+              "text": "Evidence",
+              "font": 0.055,
+              "color": "#F5F3E8",
+              "reveal": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "format": "mp4",
+      "width": 960,
+      "height": 540,
+      "compositions": [
+        {
+          "beat": "claim",
+          "background": "#152B35",
+          "seconds": 3,
+          "elements": [
+            {
+              "kind": "text",
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.13
+              ],
+              "text": "Decision record",
+              "font": 0.065,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.08,
+                0.34,
+                0.33,
+                0.3
+              ],
+              "color": "#345D70",
+              "reveal": 0
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.12,
+                0.44,
+                0.27,
+                0.12
+              ],
+              "text": "Decision",
+              "font": 0.055,
+              "color": "#F5F3E8"
+            }
+          ]
+        },
+        {
+          "beat": "trace",
+          "background": "#152B35",
+          "seconds": 3,
+          "elements": [
+            {
+              "kind": "text",
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.13
+              ],
+              "text": "Decision record",
+              "font": 0.065,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.08,
+                0.34,
+                0.33,
+                0.3
+              ],
+              "color": "#345D70",
+              "reveal": 0
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.12,
+                0.44,
+                0.27,
+                0.12
+              ],
+              "text": "Decision",
+              "font": 0.055,
+              "color": "#F5F3E8"
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.41,
+                0.48,
+                0.18,
+                0.035
+              ],
+              "color": "#E8B85A",
+              "reveal": 0.5
+            },
+            {
+              "kind": "rect",
+              "box": [
+                0.59,
+                0.34,
+                0.33,
+                0.3
+              ],
+              "color": "#286A59",
+              "reveal": 1
+            },
+            {
+              "kind": "text",
+              "box": [
+                0.63,
+                0.44,
+                0.27,
+                0.12
+              ],
+              "text": "Evidence",
+              "font": 0.055,
+              "color": "#F5F3E8",
+              "reveal": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

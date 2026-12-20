@@ -1,0 +1,1 @@
+{"parent":{"project_id":"CS-001-Stones","version":"v001","manifest_sha256":"REPLACE_WITH_INDEPENDENTLY_TRUSTED_SHA256"},"profiles":[{"id":"portrait","width":1080,"height":1920},{"id":"carousel","width":1080,"height":1080}],"intent":"REPLACE: purpose, audience, argument, desired response","pins":[],"project_scope":"CS-001-Stones"}

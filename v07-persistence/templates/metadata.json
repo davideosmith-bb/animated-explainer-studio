@@ -1,0 +1,26 @@
+{
+  "title": "Project title",
+  "harness": {
+    "version": "0.7.0-rc2",
+    "package_sha256": null
+  },
+  "host": {
+    "name": "execution host",
+    "model": "model",
+    "runtime": {}
+  },
+  "entrypoint": "Configuration/reproduce.py",
+  "intent": "Creative objective",
+  "status": "draft",
+  "parent_version": null,
+  "qa": {
+    "verified": [],
+    "not_tested": [],
+    "limitations": []
+  },
+  "rights": [],
+  "missing_resources": [],
+  "render_commands": [],
+  "external_dependencies": [],
+  "parent_manifest_sha256": null
+}

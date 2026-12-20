@@ -1,0 +1,96 @@
+{
+  "project_id": "",
+  "revision": "",
+  "reviewer_role": "",
+  "gate_statuses": {
+    "Q01": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "Q02": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "Q03": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "Q04": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "Q05": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "Q06": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "Q07": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "Q08": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "Q09": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "Q10": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "Q11": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "Q12": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "Q13": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    }
+  },
+  "findings": [],
+  "rubric_ratings": {},
+  "human_creative_acceptance": "pending",
+  "publication_permission": "not_granted",
+  "review_scope": "",
+  "runtime_seconds": null,
+  "cost": null,
+  "limitations": [],
+  "version": "0.5",
+  "audience_evaluation": {
+    "reviewer_count": null,
+    "comprehension": null,
+    "engagement": null,
+    "resonance": null,
+    "delayed_recall": null,
+    "questions": [],
+    "evidence": [],
+    "limitations": []
+  },
+  "directorial_deviations": [],
+  "style_selection": {
+    "status": "UNVERIFIED",
+    "representative_beat": "",
+    "alternatives": [],
+    "selected_option": null,
+    "decision_evidence": null,
+    "explicit_delegation": false,
+    "visual_bible_reference": null,
+    "approved_deviations": []
+  },
+  "library_versions": {
+    "visual_style": "0.2",
+    "motion_cinematography": "0.1"
+  },
+  "selected_style_ids": [],
+  "motion_technique_tests": [],
+  "comparative_scene_evidence": []
+}

@@ -1,0 +1,317 @@
+{
+  "version": "0.6",
+  "title": "RC2 cinematic engineering fixture",
+  "audience_outcome": "Understand motion and adaptation",
+  "storytelling_mode": "visual-led",
+  "treatment": "Abstract engineering fixture",
+  "sources": [
+    "Synthetic test"
+  ],
+  "assets": [],
+  "beats": [
+    {
+      "id": "open",
+      "inference": "Knowledge into value",
+      "review_question": "What changed?"
+    },
+    {
+      "id": "close",
+      "inference": "Judgement directs action",
+      "review_question": "What changed?"
+    }
+  ],
+  "canonical": [
+    {
+      "beat": "open",
+      "background": "#102238",
+      "seconds": 2,
+      "transition_in": 0.25,
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1
+        },
+        {
+          "time": 2,
+          "zoom": 1.12,
+          "x": 0.04
+        }
+      ],
+      "elements": [
+        {
+          "id": "title",
+          "kind": "text",
+          "box": [
+            0.08,
+            0.08,
+            0.84,
+            0.17
+          ],
+          "color": "#FFFFFF",
+          "text": "Knowledge into value",
+          "font": 0.05,
+          "weight": "bold",
+          "wrap": "auto",
+          "depth": 0
+        },
+        {
+          "id": "far",
+          "kind": "ellipse",
+          "box": [
+            0.25,
+            0.35,
+            0.2,
+            0.2
+          ],
+          "color": "#235B76",
+          "role": "background",
+          "depth": 0.3
+        },
+        {
+          "id": "near",
+          "kind": "ellipse",
+          "box": [
+            0.45,
+            0.45,
+            0.18,
+            0.18
+          ],
+          "color": "#E7B765",
+          "depth": 1.2,
+          "keyframes": [
+            {
+              "time": 0,
+              "x": 0
+            },
+            {
+              "time": 2,
+              "x": 0.12,
+              "scale": 1.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "beat": "close",
+      "background": "#102238",
+      "seconds": 2,
+      "transition_out": 0.25,
+      "camera": [
+        {
+          "time": 0,
+          "zoom": 1
+        },
+        {
+          "time": 2,
+          "zoom": 1.12,
+          "x": 0.04
+        }
+      ],
+      "elements": [
+        {
+          "id": "title",
+          "kind": "text",
+          "box": [
+            0.08,
+            0.08,
+            0.84,
+            0.17
+          ],
+          "color": "#FFFFFF",
+          "text": "Judgement directs action",
+          "font": 0.05,
+          "weight": "bold",
+          "wrap": "auto",
+          "depth": 0
+        },
+        {
+          "id": "far",
+          "kind": "ellipse",
+          "box": [
+            0.25,
+            0.35,
+            0.2,
+            0.2
+          ],
+          "color": "#235B76",
+          "role": "background",
+          "depth": 0.3
+        },
+        {
+          "id": "near",
+          "kind": "ellipse",
+          "box": [
+            0.45,
+            0.45,
+            0.18,
+            0.18
+          ],
+          "color": "#E7B765",
+          "depth": 1.2,
+          "keyframes": [
+            {
+              "time": 0,
+              "x": 0
+            },
+            {
+              "time": 2,
+              "x": 0.12,
+              "scale": 1.2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "landscape",
+      "format": "mp4",
+      "width": 640,
+      "height": 360,
+      "fps": 24,
+      "safe_preset": "standard",
+      "overrides": {
+        "open": {
+          "elements": {
+            "title": {
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.17
+              ]
+            }
+          }
+        },
+        "close": {
+          "elements": {
+            "title": {
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.17
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "portrait",
+      "format": "mp4",
+      "width": 360,
+      "height": 640,
+      "fps": 30,
+      "safe_preset": "vertical-ui",
+      "overrides": {
+        "open": {
+          "elements": {
+            "title": {
+              "box": [
+                0.1,
+                0.12,
+                0.7,
+                0.15
+              ]
+            }
+          }
+        },
+        "close": {
+          "elements": {
+            "title": {
+              "box": [
+                0.1,
+                0.12,
+                0.7,
+                0.15
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "square",
+      "format": "mp4",
+      "width": 480,
+      "height": 480,
+      "fps": 25,
+      "safe_preset": "standard",
+      "overrides": {
+        "open": {
+          "elements": {
+            "title": {
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.18
+              ]
+            }
+          }
+        },
+        "close": {
+          "elements": {
+            "title": {
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.18
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "feed",
+      "format": "mp4",
+      "width": 400,
+      "height": 500,
+      "fps": 24,
+      "safe_preset": "standard",
+      "overrides": {
+        "open": {
+          "elements": {
+            "title": {
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.18
+              ]
+            }
+          }
+        },
+        "close": {
+          "elements": {
+            "title": {
+              "box": [
+                0.08,
+                0.08,
+                0.84,
+                0.18
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "cues": [
+    {
+      "beat": "open",
+      "time": 0,
+      "label": "start"
+    },
+    {
+      "beat": "close",
+      "time": 2,
+      "label": "second beat"
+    }
+  ]
+}

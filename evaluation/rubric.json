@@ -1,0 +1,108 @@
+{
+  "version": "0.4.1",
+  "scale": "1–5, 2/4 intermediate, null not assessed",
+  "weights_total": 100,
+  "scoring": "weighted mean = sum(weight*rating)/sum(assessed weights); any missing dimension makes score provisional; engagement requires human viewer evidence, not self-rating; no neutral imputation; no release threshold; v0.4 scores not directly comparable to v0.1",
+  "hard_gates": [
+    "material facts and claim status",
+    "rights and confidentiality",
+    "required accessibility/legibility",
+    "media decode and audio integrity",
+    "authorised release and human review",
+    "narration acquisition and timing contract",
+    "capability and agreed deliverable",
+    "required audience/directorial review"
+  ],
+  "criteria": [
+    {
+      "id": "story",
+      "weight": 20,
+      "name": "Narrative architecture",
+      "anchors": {
+        "1": "Events unrelated; desired response unclear",
+        "3": "Clear sequence and theme, some exposition",
+        "5": "Every beat earns its place and advances a coherent audience experience"
+      }
+    },
+    {
+      "id": "engagement",
+      "weight": 20,
+      "name": "Audience engagement (human evidence)",
+      "anchors": {
+        "1": "Viewer reports disengagement or desire to stop",
+        "3": "Viewer reports sustained interest with weaker passages",
+        "5": "Viewer reports compelling sustained attention, curiosity and meaningful payoff"
+      }
+    },
+    {
+      "id": "composition",
+      "weight": 10,
+      "name": "Staging and visual hierarchy",
+      "anchors": {
+        "1": "Competing or obscured subjects",
+        "3": "Mostly readable; occasional competition",
+        "5": "Intended subject is consistently evident and composition purposeful"
+      }
+    },
+    {
+      "id": "camera",
+      "weight": 15,
+      "name": "Cinematography and editorial rhythm",
+      "anchors": {
+        "1": "Unmotivated or disorienting moves",
+        "3": "Generally coherent, some weak transitions",
+        "5": "Framing, revelation, continuity and edit rhythm sustain a meaningful viewing experience"
+      }
+    },
+    {
+      "id": "motion",
+      "weight": 10,
+      "name": "Choreography and rhythm",
+      "anchors": {
+        "1": "Uniform, distracting or mistimed motion",
+        "3": "Functional animation, occasional dead space",
+        "5": "Timing and movement convey meaning, with contrast and holds"
+      }
+    },
+    {
+      "id": "identity",
+      "weight": 10,
+      "name": "Art direction and motifs",
+      "anchors": {
+        "1": "Inconsistent or generic style",
+        "3": "Consistent palette and some recurring elements",
+        "5": "Coherent, appropriately sophisticated visual world; craft and motifs strengthen communicative intent"
+      }
+    },
+    {
+      "id": "sound",
+      "weight": 5,
+      "name": "Sound and audiovisual timing",
+      "anchors": {
+        "1": "Speech obscured or cues conflict",
+        "3": "Intelligible, reasonable cueing",
+        "5": "Voice, music, effects and silence work together purposefully"
+      }
+    },
+    {
+      "id": "evidence",
+      "weight": 5,
+      "name": "Accuracy, agency and credibility",
+      "anchors": {
+        "1": "Material misleading implications",
+        "3": "Facts correct, proposals mostly distinguished",
+        "5": "Evidence, uncertainty and authority are explicit and credible"
+      }
+    },
+    {
+      "id": "invitation",
+      "weight": 5,
+      "name": "Audience relevance and ending",
+      "anchors": {
+        "1": "Unclear why viewer should care",
+        "3": "Relevant conclusion and action",
+        "5": "Specific, credible invitation makes participation meaningful"
+      }
+    }
+  ]
+}

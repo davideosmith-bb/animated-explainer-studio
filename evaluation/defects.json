@@ -1,0 +1,182 @@
+{
+  "version": "0.4.1",
+  "severity": [
+    "blocker",
+    "major",
+    "minor",
+    "advisory"
+  ],
+  "finding_fields": [
+    "id",
+    "timestamp",
+    "observed_evidence",
+    "impact",
+    "cause_hypothesis",
+    "correction",
+    "verification",
+    "status"
+  ],
+  "defects": [
+    {
+      "id": "CD01",
+      "name": "Unmotivated camera move",
+      "symptom": "Camera moves without revealing, connecting or emphasising meaning",
+      "detection": "Compare start/end framing; ask what new meaning appears",
+      "correction": "Remove move or change destination"
+    },
+    {
+      "id": "CD02",
+      "name": "Competing focal points",
+      "symptom": "Two primary subjects compete or obscure each other",
+      "detection": "Frame inspection at action/hold; protected bounds",
+      "correction": "Restage, change hierarchy, reserve negative space"
+    },
+    {
+      "id": "CD03",
+      "name": "Continuity break",
+      "symptom": "Identity, geometry or direction changes without reason",
+      "detection": "Compare join frames and motion",
+      "correction": "Match action/anchor or establish new view"
+    },
+    {
+      "id": "CD04",
+      "name": "Unintended persistence",
+      "symptom": "Departed local artwork stays visible",
+      "detection": "Visibility schedule + transition frames",
+      "correction": "Explicit exit and new entrance"
+    },
+    {
+      "id": "CD05",
+      "name": "Orientation mismatch",
+      "symptom": "Vehicle nose or directional object opposes path",
+      "detection": "Forward axis and tangent + playback",
+      "correction": "Correct rotation offset"
+    },
+    {
+      "id": "CD06",
+      "name": "False quantitative implication",
+      "symptom": "Scale, observed vs estimated or units misrepresented",
+      "detection": "Check claims against source",
+      "correction": "Fix scale, mark observations and caveats"
+    },
+    {
+      "id": "CD07",
+      "name": "Authority ambiguity",
+      "symptom": "Pilot or agent appears to release without approval",
+      "detection": "Trace paths and gate states",
+      "correction": "Hold at explicit decision and separate conditional outcomes"
+    },
+    {
+      "id": "CD08",
+      "name": "Over-repeated imagery",
+      "symptom": "Same abstract object represents unrelated concepts without differentiation",
+      "detection": "Compare beats and motif roles",
+      "correction": "Use functional variation, real evidence or new framing"
+    },
+    {
+      "id": "CD09",
+      "name": "Weak temporal emphasis",
+      "symptom": "Critical fact disappears before comprehension or action remains static too long",
+      "detection": "Read at target size; playback and cue check",
+      "correction": "Adjust reveal, hold or cut"
+    },
+    {
+      "id": "CD10",
+      "name": "Audio conflict",
+      "symptom": "Music, effects or edit obscure narration",
+      "detection": "Listen at target device; inspect levels",
+      "correction": "Mix, duck, retime or attenuate"
+    },
+    {
+      "id": "CD11",
+      "name": "Evidence vs concept confusion",
+      "symptom": "Illustration presented as actual result or personnel",
+      "detection": "Review captions and asset provenance",
+      "correction": "Mark conceptual scene and use actual evidence for claims"
+    },
+    {
+      "id": "CD12",
+      "name": "Unclear audience invitation",
+      "symptom": "Ending celebrates technology without actionable audience role",
+      "detection": "Review closing question and response",
+      "correction": "Return to people; specify open next step"
+    },
+    {
+      "id": "CD13",
+      "name": "Unintended clipping",
+      "symptom": "Required text, captions, markers or a protected focal subject are unintentionally cut by viewport, mask or asset bounds",
+      "detection": "Review projected bounds across camera movement, animation extrema, transitions and actual playback; distinguish documented intentional cropping",
+      "correction": "Restage, adjust camera or layout, pad assets or repair masks, then re-review entire affected interval"
+    },
+    {
+      "id": "CD14",
+      "name": "Fabricated geography",
+      "symptom": "Invented coastline or unverified marker represented as real geography",
+      "detection": "Verify actual source dataset, projection, coordinates and rendered location",
+      "correction": "Use authoritative geometry or explicitly labelled conceptual diagram"
+    },
+    {
+      "id": "CD15",
+      "name": "Container overflow or text collision",
+      "symptom": "Text exceeds its panel or obscures unrelated text or subject",
+      "detection": "Measured ink bounds, padding, per-frame projected overlap and encoded-frame review",
+      "correction": "Reflow, shorten faithfully, recompose, split or retime; rerender before delivery"
+    },
+    {
+      "id": "CD16",
+      "name": "Slide-like substitution",
+      "symptom": "Static title and text panels replace visual storytelling despite cosmetic transitions",
+      "detection": "Identify actual state change and causal visual event per shot",
+      "correction": "Rebuild narrative and art direction around action and relationships, not text panels"
+    },
+    {
+      "id": "CD17",
+      "name": "Unverified delivery",
+      "symptom": "Missing output, corrupt frames, incomplete review or claim of tests not performed",
+      "detection": "Actual file, expected profile, decoded frames, QA evidence and honest coverage",
+      "correction": "Run missing checks or label draft and unverified limitations"
+    },
+    {
+      "id": "CD18",
+      "name": "Narration fitted to locked film",
+      "symptom": "Human required to match pre-rendered timing",
+      "detection": "Check recording and timeline-lock chronology",
+      "correction": "Acquire natural recording and retime visuals"
+    },
+    {
+      "id": "CD19",
+      "name": "Shot substituted for film",
+      "symptom": "Short clip or plan presented as requested complete film",
+      "detection": "Compare actual media and agreed deliverable",
+      "correction": "Verify assembly or label partial handoff"
+    },
+    {
+      "id": "CD20",
+      "name": "Spectacle without purpose",
+      "symptom": "Flourish distracts or replaces explanation",
+      "detection": "Compare intended audience response and actual motion",
+      "correction": "Preserve useful craft; reduce distracting effects"
+    },
+    {
+      "id": "CD21",
+      "name": "Concept without directorial realisation",
+      "symptom": "Approved concept exists but shots lack anticipation, continuity or payoff",
+      "detection": "Review story reel and human feedback",
+      "correction": "Re-stage, revise rhythm and visual relationships"
+    },
+    {
+      "id": "CD22",
+      "name": "Generic visual economy",
+      "symptom": "Simplification removes identity or meaning",
+      "detection": "Compare cast and style frames to audience objective",
+      "correction": "Enrich recognisable artwork where useful"
+    },
+    {
+      "id": "CD23",
+      "name": "Unsubstantiated audience engagement",
+      "symptom": "Self-rating or technical pass used as evidence of audience response",
+      "detection": "Check human feedback records",
+      "correction": "Mark engagement unverified and seek audience review"
+    }
+  ]
+}

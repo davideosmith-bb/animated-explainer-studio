@@ -1,0 +1,15 @@
+# Lightweight validation utilities (optional, renderer-neutral)
+These are local, inspectable Python scripts, not a rendering engine. Run from the extracted skill directory. Python 3.11+ recommended. `check_layout.py` uses only the standard library; `check_media.py` requires installed FFmpeg and ffprobe. Exit 0 = pass, exit 2 = failed/invalid/unavailable. The scripts do not fetch network resources or send data externally. Use equivalent native checks if needed, report missing evidence. Do not execute untrusted third-party asset code or install dependencies without permission.
+
+## Layout log contract
+The renderer (not a post-hoc guessed report) must emit one JSON object per line. First line is a header, then one record per output frame with contiguous zero-based frame indices. Coordinates are pixels in final output space, after all world/group/camera transforms. Bounds = `[left, top, right, bottom]` of actual visible ink or projected object before clipping; measure text with actual font and wrapping, include stroke. Only explicit `visible:false` omits an inactive object. All visible text must be protected. Use `subject` for protected focal objects, `artwork` and `decoration` for other foreground items, `background` for non-occluding backdrop, `container` for a panel. A container relationship grants an exemption only between child and its actual parent, and checks containment plus padding. Declare visibility schedule for each essential text or object across its intended frame interval (minimum one required). Other protected objects are checked whenever visible. Do not reclassify occluding objects as background to force passing. `clip` is optional rectangular resolved clip; use pixel/mask checks separately for nonrectangular masks. Explicit, scoped pair exceptions require a reason and start/end frames; visually inspect exceptions. Tolerance is 0–1 pixel; margin defaults to 5%. The checker does not see pixel data or infer omitted objects. Conservative AABBs can over-report irregular artwork; resolve or justify, never ignore blindly.
+
+Example header and frame records: `examples/layout-pass.jsonl` and `examples/layout-fail.jsonl`. Run:
+
+```sh
+python scripts/self_test.py
+python scripts/check_layout.py examples/layout-pass.jsonl --output layout-report.json
+python scripts/check_media.py final.mp4 --width 1280 --height 720 --fps 24 --frames 2160 --audio required --output media-report.json
+```
+
+The failing sample should exit 2; it includes a mid-motion overflow/collision. In a real film export a record for every frame including transitions. Check actual encoded frames to catch bad logs, hidden text, incorrect colours and glyph issues. Media validation checks declared profile, average fps, decoded frame count, stream duration within documented tolerances and fail-on-error full decode, not exact packet cadence or perceptual sync; stricter cadence checks can be added using backend frame timestamps where necessary. The caller must set expected values from the production plan, not from the final output. If no audio requested, use `--audio absent`.

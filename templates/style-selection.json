@@ -1,0 +1,43 @@
+{
+  "representative_beat": "",
+  "comparison_constants": {},
+  "alternatives": [
+    {
+      "id": "A",
+      "style": "",
+      "rendered_image": "",
+      "motion_preview": null,
+      "rationale": "",
+      "tradeoffs": "",
+      "feasibility": ""
+    }
+  ],
+  "decision": {
+    "status": "pending",
+    "selected_ids": [],
+    "explicit_delegation": false,
+    "evidence": null,
+    "scope": ""
+  },
+  "visual_bible": {
+    "reference_images": [],
+    "palette": [],
+    "typography": "",
+    "materials": "",
+    "lighting": "",
+    "depth": "",
+    "asset_rules": "",
+    "motion_rules": "",
+    "transition_rules": "",
+    "act_variations": []
+  },
+  "deviations": [],
+  "version": "0.5",
+  "library_versions": {
+    "visual_style": "0.2",
+    "motion_cinematography": "0.1"
+  },
+  "selected_style_ids": [],
+  "motion_technique_tests": [],
+  "comparative_scene_evidence": []
+}

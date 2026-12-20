@@ -1,0 +1,8 @@
+{
+  "project_id": "example-project",
+  "selections": [
+    {"profile": "vertical-video", "channels": ["tiktok", "instagram-reels", "youtube-shorts"]}
+  ],
+  "preserve_editable": true,
+  "notes": "Example only: commission exactly this shared vertical deliverable."
+}

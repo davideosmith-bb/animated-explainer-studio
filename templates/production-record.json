@@ -1,0 +1,72 @@
+{
+  "version": "0.5",
+  "project_id": "",
+  "revision": "",
+  "source_inputs": [],
+  "claims": [],
+  "audience": "",
+  "theme": "",
+  "desired_response": "",
+  "profile": {
+    "width": 1280,
+    "height": 720,
+    "fps": "24",
+    "expected_frames": null,
+    "audio": "required"
+  },
+  "host_capabilities": {},
+  "backend": {},
+  "narration": {
+    "source": "",
+    "timing_status": "unverified",
+    "mode": "human_or_other_unset",
+    "acquisition_gate": "UNVERIFIED",
+    "recording_reference": "",
+    "cue_sheet": [],
+    "timeline_lock_status": "unlocked",
+    "exception_approval": null
+  },
+  "beats": [],
+  "asset_manifest": [],
+  "shots": [],
+  "review_mode": "collaborative",
+  "approval_records": [],
+  "output_files": [],
+  "limitations": [],
+  "communicative_intent": {
+    "comprehension": "",
+    "engagement": "",
+    "resonance": "",
+    "retention": "",
+    "audience_questions": []
+  },
+  "directorial_treatment": {
+    "anticipation": "",
+    "revelation": "",
+    "world_anchors": [],
+    "motif_states": [],
+    "rhythm": "",
+    "payoff": "",
+    "approved_deviations": []
+  },
+  "output_contract": {},
+  "shot_techniques": [],
+  "assembly_ledger": [],
+  "style_selection": {
+    "status": "UNVERIFIED",
+    "representative_beat": "",
+    "alternatives": [],
+    "selected_option": null,
+    "decision_evidence": null,
+    "explicit_delegation": false,
+    "visual_bible_reference": null,
+    "approved_deviations": []
+  },
+  "library_versions": {
+    "visual_style": "0.2",
+    "motion_cinematography": "0.1"
+  },
+  "selected_style_ids": [],
+  "motion_technique_tests": [],
+  "comparative_scene_evidence": []
+}

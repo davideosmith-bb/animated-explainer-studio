@@ -1,0 +1,15 @@
+# Creative Assurance
+Apply `references/quality-gates.md`, `evaluation/defects.json` and `evaluation/rubric.json`. Use evidence from actual output, not the intended storyboard alone. Independent critic if available; otherwise conduct a fresh review pass and disclose that the same model authored it.
+
+1. Read source ledger and treatment, then inspect actual encoded frames at every shot entry/exit/hold, camera extrema, rapid transitions, densest text and key claims. Use full-size crops and reduced-size viewing. If continuous motion/video/audio tools are available, inspect playback. Verify geometry and direction, persistence, readability, hierarchy, visual style and semantic identity. Log exact timestamp and symptom; mark cause as hypothesis. No fake observations.
+2. For code output, demand instrumentation of visible projected content for every frame, including transforms and clip bounds. Verify against renderer output sampling. The supplied layout helper checks missing frames, safe areas, containment and conservative overlaps; it does not see pixels or detect all occlusion. If output is from opaque generation, use available frame inspection and report the missing automatic coverage. Never mark unperformed checks passed.
+3. Check factual claims, scale/units/source scope, map provenance, illustrative versus real evidence, privacy and rights, audio presence and integrity, exact expected frame counts/profile/duration. Review actual audio intelligibility and cue timing separately from decode. Confirm output exists and is playable.
+4. Fail hard gates for known errors; use minimal targeted revision, repeat checks on corrected scenes and full assembled output. Do not let high aesthetic score excuse a blocker. No arbitrary cropping exceptions or ignored collisions. Record exclusions with purpose, scope and evidence.
+5. Deliver technical report (pass/fail/unverified/not applicable), creative rubric with unassessed dimensions left blank, review evidence and limitations. Human approves artistic quality and publication separately. Record feedback in review record; don't infer independent transfer or measured persuasion from user preference.
+
+## v0.4 audience and process review
+Check Q10–Q12 in addition to Q01–Q09. Compare actual film to intended audience journey, treatment and agreed deliverable. Assess whether imagery serves clarity, immersion or resonance rather than grading detail alone. Collect human evidence of comprehension, engagement, resonance and delayed recall when feasible; self-critique and sampled frames do not establish viewer engagement. Use null for missing rubric dimensions; no neutral imputation. Record audience size, response scope, actual playback coverage and any deviations from the approved creative direction. No PASS on a known mismatch or absent required evidence.
+
+
+## Q13 review
+Verify actual alternatives, selection/delegation evidence, visual bible and fidelity of representative rendered frames and motion. Do not confuse internal aesthetic review with user selection.
