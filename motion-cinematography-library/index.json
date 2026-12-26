@@ -205,5 +205,12 @@
     "family": "Timing",
     "profile": "techniques/MC-029.md",
     "evidence": "Reconstructed timing helper with local tests"
+  },
+  {
+    "id": "MC-030",
+    "name": "Living Sketch",
+    "family": "Animation traditions",
+    "profile": "techniques/MC-030.md",
+    "evidence": "Written technique and field test. Cross-host creative validation pending."
   }
 ]
