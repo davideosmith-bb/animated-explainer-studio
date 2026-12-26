@@ -35,3 +35,7 @@ PASS: actual comparable rendered alternatives, recorded selection or explicit de
 
 ## v0.5 interpretation (same 13 gates)
 Q02/Q13 require comparable environmental and explanatory frames where both are relevant, style-bible evidence and renewed approval for material deviations. Q05 includes focus, lighting, spatial continuity and semantic motion review; Q08/Q12 assess whether these improve audience attention, comprehension and resonance. Sampled images cannot establish motion or rhythm; actual human responses are needed for engagement. Record library component versions and shot-level technique tests. No new gate replaces existing hard stops.
+
+## 1.2 clarification for Q06 and Q07
+
+Record scene changes or a reason to sustain, plus planned silence. Require timing and decode evidence for the local materials used. Distinguish structural legacy checks, strict preflight, final mix measurements and actual listening. A successful duration check alone says nothing about repetition, emotional fit, speech intelligibility or synchronisation at a cut. Keep human listening unverified until it occurs. Apply [Q14](../convergence/visual-first.md) to the muted cut.
