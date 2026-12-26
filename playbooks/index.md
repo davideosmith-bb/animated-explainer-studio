@@ -1,6 +1,6 @@
 # Playbook catalogue
 
-Playbooks inherited and extended through v0.4. They are original editorial motion-design methods, not validated EMGE JSON. Use the most suitable technique, not all of them.
+The catalogue includes PB13 from 1.2.0-rc.1 with scene audio revisions in RC2. They are original editorial motion-design methods, not validated EMGE JSON. Use the most suitable technique, not all of them.
 
 | ID | Playbook | Use when |
 |---|---|---|
@@ -16,3 +16,4 @@ Playbooks inherited and extended through v0.4. They are original editorial motio
 | PB10 | [Persistent worlds and progressive revelation](10-persistent-world.md) | Reveal relationships through coherent environments |
 | PB11 | [Motif evolution and bookending](11-motif-payoff.md) | Earn narrative payoff and distinguish possible from realised |
 | PB12 | [Hybrid shot commissioning](12-hybrid-shot.md) | Integrate specialist imagery or footage without losing editorial control |
+| PB13 | [Mixed-media documentary](13-documentary.md) | Combine archival evidence, maps, photography and a changing score |
