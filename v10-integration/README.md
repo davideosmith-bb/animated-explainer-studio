@@ -17,3 +17,7 @@ Start with root SKILL.md. This is an additive integration release, not a new ren
 
 ## Deployment
 Use one universal archive, root SKILL.md, no enclosing folder, two directory segments maximum. Validate actual upload limits before import; if the host cannot import the canonical package, use a measured compact distribution or authorised handoff, not an untested claim. Validate each deployment separately.
+
+## 1.2.0-rc.2 validation
+
+The integration component retains its own version. Run `python3 v10-integration/documentary_smoke.py new-audio-check` from the skill root in addition to the existing smoke test. It edits the bundled technical pulses, verifies archive audio removal, checks the MP4 picture change and decoded pulse timing, and writes a technical report. The diagnostic WAV is reserved for this type of test. The creative regression suite includes 52 documentary tests. The six suites total 318 tests.

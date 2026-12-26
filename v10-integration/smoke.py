@@ -16,7 +16,7 @@ def main():
         root=Path(tmp); repo=root/'repo'; src=root/'source'; src.mkdir(); (src/'Deliverables').mkdir()
         (src/'README.md').write_text('Synthetic one-second procedural integration fixture; no creative quality claim.\n'); (src/'HANDOFF.md').write_text('Run render.py landscape or portrait with output path.\n'); (src/'render.py').write_text(RENDER_SOURCE)
         first=p.delivery({'project_id':'Smoke','selections':[{'profile':'landscape-video','width':160,'height':90}]}); second=p.delivery({'project_id':'Smoke','selections':[{'profile':'vertical-video','width':90,'height':160}]})
-        meta=dict(title='Synthetic integration smoke',harness='1.0.0-rc1',host='local fixture',entrypoint='render.py',intent='technical verification only',status='draft',qa={})
+        meta=dict(title='Synthetic integration smoke',harness=json.loads((Path(__file__).resolve().parents[1]/'manifest.json').read_text())['version'],host='local fixture',entrypoint='render.py',intent='technical verification only',status='draft',qa={})
         landscape=src/'Deliverables/landscape.mp4'; subprocess.run([sys.executable,str(src/'render.py'),'landscape',str(landscape)],check=True,timeout=20)
         first_measure=p.measure_media(landscape,first['outputs'][0]); landscape_sha=digest(landscape); parent=p.studio.snapshot(repo,src,'Smoke','v001',meta); parent_sha=digest(parent/'manifest.json'); bundle=p.export_bundle(parent,root/'bundle',parent_sha,4096)
         imported=p.import_bundle(bundle,root/'received',parent_sha); assert p.studio.verify(imported)==p.studio.verify(parent)
