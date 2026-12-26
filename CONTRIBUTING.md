@@ -14,3 +14,7 @@ python3 v10-integration/smoke.py smoke.json
 ```
 
 The next priorities are verifying imports with users on different hosts, fixing first-run problems and improving the handoff when a host cannot render.
+
+## 1.2 RC2 checks
+
+Use a new directory for the audio test. Run `python3 v10-integration/documentary_smoke.py audio-check` and `python3 scripts/test_documentary.py`. The latter is already included in the six-suite regression command. Count it only once. Expect 318 total checks with no failures, skips or timeouts. Inspect the returned result and run package-check against the actual ZIP. Check host import separately. Document missing prerequisites, creative defects and when a human actually listened.

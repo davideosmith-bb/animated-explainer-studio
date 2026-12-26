@@ -1,0 +1,35 @@
+# Animated Explainer Studio change log
+
+## 1.2.1 · Living Sketch reference check · 26 December 2026
+
+Before choosing a drawing method, check whether a likeness matters. Request missing photos, confirm details and lettering, protect private references and pause for sketch approval before colouring. Generic scenes can proceed from a description. Compare likeness only under matched conditions.
+
+## 1.2.0 · Living Sketch · 26 December 2026
+
+- Request **Living Sketch** by name or ask for progressive sketching and colouring. MC-030 traces contours, builds colour in local passes and keeps linework aligned as details move.
+- Combine approved photographs, footage and graphics using the mixed-media documentary workflow (VS-016 and PB13).
+- Plan sound changes and silence around story beats. Check source ranges, fades and levels using optional audio tools.
+- Retain all 29 earlier motion techniques and existing project formats. Rendering depends on the host. No additional service is required by the new technique.
+
+## 1.2.0-rc.2 · 24 December 2026 · evaluation
+
+- Fixed acceptance of unchanged template prompts and invalid or damaged image files. Added numeric checks, decoded archive ranges, asset review checks and collision-safe output creation.
+- Added a versioned scene sound plan with explicit silence, reasons for continuous music, audio range checks, gain, fades and optional stereo WAV assembly. Added a four-second local audio and picture test.
+- Added 52 regression cases, updated sound direction and documentary guidance, corrected the style history and removed the stale candidate download link. Package only files to avoid redundant directory entries.
+- Kept custom portrait drawing code outside the skill. It was a project-specific experiment.
+
+## 1.2.0-rc.1 · 22 December 2026 · evaluation
+
+VS-016 Mixed Media Documentary, PB13, source and cue checks, timed edit template and optional silent archive trims. The initial design came from a mixed-media documentary trial. Feedback concerned repetition across story turns.
+
+## 1.1.0 · 20 December 2026 · public beta
+
+Compact public package, fictional scholarship example, local regression helpers and reconstructed MC-029 timing helper. Preserved 18 visual profiles. Excluded private boards and production assets.
+
+## 1.0.1 · 16 December 2026
+
+Released VS-015 Editorial Data Collage and MC-029 Thematic progress indicator. A sports scorebook illustrated both techniques.
+
+## 1.0.0 · 14 December 2026
+
+Universal distribution under the Animated Explainer Studio name. Integrated creative direction, adaptive production, project persistence, reuse and selective delivery. Earlier component versions describe their own development histories.

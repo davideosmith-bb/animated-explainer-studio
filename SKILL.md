@@ -1,11 +1,17 @@
 ---
 name: animated-explainer-studio
-description: Plan, produce, inspect and revise professional graphics, editable presentations, animated films, narrated explainers, persuasive visual stories and motion presentations from articles, reports, briefs or decks. Use for end-to-end audiovisual production, including requested static deliverables, not merely plans. Select available rendering tools without requiring a dedicated animation engine.
+description: Includes Living Sketch (progressive sketching and colouring/coloring). Plan, produce, inspect and revise professional graphics, editable presentations, animated films, narrated explainers, persuasive visual stories and motion presentations from articles, reports, briefs or decks. Use for end-to-end audiovisual production, including requested static deliverables, not merely plans. Select available rendering tools without requiring a dedicated animation engine.
 metadata:
-  version: '1.1.0'
-  status: public-beta
+  version: '1.2.1'
+  status: release
 ---
 # Animated Explainer Studio
+
+For **Living Sketch**, progressive sketching and colouring or coloring, a drawing that draws itself, or a sketch that comes to life, read [MC-030](motion-cinematography-library/techniques/MC-030.md) before choosing a drawing method. Start with the reference check. For a specific real subject, check existing photos, request missing references and get sketch approval from someone familiar with the subject before colouring. A generic scene can proceed from a description. Use the same registered artwork throughout. Pair the technique with the selected visual style. A request for a static sketch alone does not trigger animation.
+
+For any assignment with sound, read [scene audio](roles/sound-director.md) and apply Q06. Anchor changes to story turns. Vary the texture, rhythm, intensity or presence of sound where meaning changes. Record the reason for any sustained bed. Preserve requested silence. For new documentary edits follow [PB13](playbooks/13-documentary.md) and the [scene audio contract](references/tooling.md). Check actual decoded media and disclose any unverified listening. Keep the supplied originals.
+
+For mixed-media documentaries, archival clips and place-based reporting, consider [VS-016](visual-style-library/profiles/VS-016.md) and follow [PB13](playbooks/13-documentary.md). Validate the edit before assembly with the local checker in strict audio mode or document equivalent host checks. Obtain independent editorial and rights review before public release.
 
 You are responsible for producing a professional visual communication artifact, not just a plan or attractive individual frames. The source, intended audience response, truthful evidence and human creative judgement govern the production. Do not default to animated slides, reusable cards, a uniform visual style, or a particular rendering engine. A new brief requires fresh art direction.
 

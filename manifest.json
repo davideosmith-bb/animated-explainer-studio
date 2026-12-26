@@ -1,21 +1,21 @@
 {
   "name": "animated-explainer-studio",
-  "version": "1.1.0",
+  "version": "1.2.1",
   "components": [
     {
       "name": "core",
-      "version": "1.1.0",
+      "version": "1.2.1",
       "entry": "SKILL.md"
     },
     {
       "name": "visual-style-library",
-      "version": "0.2.1",
+      "version": "0.3.0-rc.2",
       "entry": "visual-style-library/README.md",
       "index": "visual-style-library/index.json"
     },
     {
       "name": "motion-cinematography-library",
-      "version": "0.1",
+      "version": "0.2.1",
       "entry": "motion-cinematography-library/README.md",
       "index": "motion-cinematography-library/index.json"
     },
@@ -59,13 +59,18 @@
   ],
   "required_external_renderer": null,
   "quality_gates": 14,
-  "playbooks": 12,
+  "playbooks": 13,
   "distribution": "root-level SKILL.md; maximum two directory segments before any file; no enclosing directory",
-  "release_status": "public-beta",
+  "release_status": "release",
   "execution_policy": "convergence/ADAPTIVE-EXECUTION.md",
   "intent_schema": "convergence/intent.schema.json",
   "acceptance": "RELEASE-NOTES.md",
   "display_name": "Animated Explainer Studio",
   "legacy_name": "creative-studio",
-  "compatibility": "Existing creative-studio.* data schemas and repository layout remain supported; no project migration required."
+  "compatibility": "Existing creative-studio.* data schemas and repository layout remain supported; no project migration required.",
+  "changelog": "CHANGELOG.md",
+  "release_date": "2026-12-26",
+  "scene_audio": "1",
+  "visual_profiles": 19,
+  "motion_techniques": 30
 }

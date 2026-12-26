@@ -1,3 +1,26 @@
+# Animated Explainer Studio
+
+## 1.2.1 · Living Sketch reference check · 26 December 2026
+
+Before choosing a drawing method, check whether a likeness matters. Request missing photos, confirm details and lettering, protect private references and pause for sketch approval before colouring. Generic scenes can proceed from a description. Compare likeness only under matched conditions.
+
+## 1.2.0 · Living Sketch · 26 December 2026
+
+- Request **Living Sketch** by name or ask for progressive sketching and colouring. MC-030 traces contours, builds colour in local passes and keeps linework aligned as details move.
+- Combine approved photographs, footage and graphics using the mixed-media documentary workflow (VS-016 and PB13).
+- Plan sound changes and silence around story beats. Check source ranges, fades and levels using optional audio tools.
+- Retain all 29 earlier motion techniques and existing project formats. Rendering depends on the host. No additional service is required by the new technique.
+
+See the [example prompt](README.md#try-living-sketch) and [change log](CHANGELOG.md). Review rights, accuracy, readability and sound for each production. Cross-host parity has not been established.
+
+## Compatibility and limits
+
+The RC1 shot structure remains. Older plain cue lists receive timeline checks and an explicit legacy notice. Upgrade new edits to scene_audio version 1. Resolve placeholders, provide one decoded image for each still or document page and record explicit review for every external media asset. Existing project storage and handoff formats are unchanged. Optional operations require local capabilities described in the tooling guide. The archive contains no family imagery, commissioned footage or soundtrack.
+
+# Earlier versions
+
+Private evaluation build. Adds a documentary style, editorial workflow, cue and source checks, and optional silent archive extraction. No bundled footage. The baseline documentation follows.
+
 # v1.1.0 · Public beta · 20 December 2026
 
 Based on the 1.0.1 RC1 universal package and the final 1.0.1 release notes. MC-029 guidance and its optional path helper were reconstructed from the documented behaviour and the cricket example. This is a new distribution, not an archival copy of 1.0.1.
