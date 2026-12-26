@@ -1,0 +1,12 @@
+{
+  "seconds": 12, "scene_audio": "1",
+  "shots": [
+    {"in":0, "out":6, "type":"map", "evidence":"Replace with geography provider, source date and map purpose"},
+    {"in":6, "out":12, "type":"archive", "evidence":"Describe what is visible", "file":"archive.mp4", "offset":1, "date":"Replace with event date", "source":"Replace with URL", "creator":"Replace with creator", "rights":"Replace with licence and evidence", "credit":"Replace with exact on-screen credit", "reviewed":false}
+  ],
+  "music": [
+    {"in":0, "out":5.5, "mode":"music", "cue":"Approach", "purpose":"Orient the viewer", "change":"Fade in as the route takes shape", "fade_in":0.4, "fade_out":0.45, "offset":0, "gain_db":-12, "file":"opening.wav", "source":"Replace with origin", "creator":"Replace with artist", "rights":"Replace with licence", "credit":"Replace with credit", "date":"Replace with date", "reviewed":false},
+    {"in":5.5, "out":6.5, "mode":"silence", "cue":"Pause", "purpose":"Let the date register", "change":"Drop the score before the cut"},
+    {"in":6.5, "out":12, "mode":"ambience", "cue":"Location", "purpose":"Bring the viewer closer to the setting", "change":"Introduce separately cleared location sound", "fade_in":0.2, "fade_out":0.4, "offset":0, "gain_db":-6, "file":"location.wav", "source":"Replace with origin", "creator":"Replace with recordist", "rights":"Replace with licence", "credit":"Replace with credit", "date":"Replace with date", "reviewed":false}
+  ]
+}

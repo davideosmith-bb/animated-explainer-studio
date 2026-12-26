@@ -25,3 +25,10 @@
 
 ## v0.5 technique record per shot
 Style profile/version; motion technique IDs/version; communicative purpose; attention target and depth; focus/lighting start and end; camera and motif state; renderer or commissioning path; actual timing anchor; protected labels; prototype file; validation outcome; deviations and approval.
+
+## Sound decisions
+
+| In / out | Scene and purpose | Source, review and offset | Audible change or reason to sustain | Level and fades | Speech priority / silence | Listening result |
+|---|---|---|---|---|---|---|
+
+For new documentaries use scene_audio version 1. Log audio-only review, picture-sync checks and any differences between orientations.
