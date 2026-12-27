@@ -1,5 +1,11 @@
 # Animated Explainer Studio change log
 
+## 1.3.0 · 27 December 2026
+
+- Added optional capability assessment and local probe matching. Missing proof leaves a route unknown. A failed required local check marks it unavailable.
+- Added an advisory comparison of a proposed paid operation against separately verified limits. Discovery and review grant no authority.
+- Extended PB13 with replaceable motion inserts, continuous disclosure and a gradual return to the original still. Added guidance for rediscovering connected tools and checking the whole moving limb.
+
 ## 1.2.1 · Living Sketch reference check · 26 December 2026
 
 Before choosing a drawing method, check whether a likeness matters. Request missing photos, confirm details and lettering, protect private references and pause for sketch approval before colouring. Generic scenes can proceed from a description. Compare likeness only under matched conditions.

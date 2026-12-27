@@ -1,10 +1,10 @@
 {
   "name": "animated-explainer-studio",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "components": [
     {
       "name": "core",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "entry": "SKILL.md"
     },
     {
@@ -69,7 +69,6 @@
   "legacy_name": "creative-studio",
   "compatibility": "Existing creative-studio.* data schemas and repository layout remain supported; no project migration required.",
   "changelog": "CHANGELOG.md",
-  "release_date": "2026-12-26",
   "scene_audio": "1",
   "visual_profiles": 19,
   "motion_techniques": 30

@@ -1,5 +1,14 @@
 # Animated Explainer Studio
 
+## 1.3.0 · Creative tools and documentary scenes · 27 December 2026
+
+- Start with what viewers should understand or feel. Compare the strongest available local approach with any benefit from an external tool. Recheck connected capabilities when the environment changes.
+- Use [optional checks](v10-integration/OPTIONS.md) to test local capabilities and flag missing evidence or changes to a proposed paid shot. Confirm transfer, processing and spending permissions separately before acting.
+- For [documentaries](playbooks/13-documentary.md), distinguish evidence, imagined atmosphere and a specific gesture. Preserve the original and its credit, keep the insert replaceable, disclose imagined action through transitions and verify the return to the source.
+- Review limbs and contact throughout movement, including the attachment to the torso.
+
+**Limits.** The host supplies tools and must verify actual access, permissions and cost. The offline helpers cannot authenticate consent, call a provider or spend credits. A technical pass cannot establish believable movement, historical accuracy or identical results across hosts. No new mandatory dependency or migration of existing projects is required.
+
 ## 1.2.1 · Living Sketch reference check · 26 December 2026
 
 Before choosing a drawing method, check whether a likeness matters. Request missing photos, confirm details and lettering, protect private references and pause for sketch approval before colouring. Generic scenes can proceed from a description. Compare likeness only under matched conditions.

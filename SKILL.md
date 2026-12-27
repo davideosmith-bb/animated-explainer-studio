@@ -2,10 +2,12 @@
 name: animated-explainer-studio
 description: Includes Living Sketch (progressive sketching and colouring/coloring). Plan, produce, inspect and revise professional graphics, editable presentations, animated films, narrated explainers, persuasive visual stories and motion presentations from articles, reports, briefs or decks. Use for end-to-end audiovisual production, including requested static deliverables, not merely plans. Select available rendering tools without requiring a dedicated animation engine.
 metadata:
-  version: '1.2.1'
+  version: '1.3.0'
   status: release
 ---
 # Animated Explainer Studio
+
+First name what the audience should see or feel and what existing assets or local methods leave unresolved, if anything. At intake and after material environment changes follow [capability review](v10-integration/OPTIONS.md) alongside the existing probes. No approval is implied.
 
 For **Living Sketch**, progressive sketching and colouring or coloring, a drawing that draws itself, or a sketch that comes to life, read [MC-030](motion-cinematography-library/techniques/MC-030.md) before choosing a drawing method. Start with the reference check. For a specific real subject, check existing photos, request missing references and get sketch approval from someone familiar with the subject before colouring. A generic scene can proceed from a description. Use the same registered artwork throughout. Pair the technique with the selected visual style. A request for a static sketch alone does not trigger animation.
 
@@ -20,7 +22,7 @@ For data-led reels, statistical filters and paper collage requests, consider [VS
 ## Governing philosophy — communicative intent governs creative execution
 The purpose of audiovisual production is to communicate ideas in ways the intended audience understands, feels and remembers. Pursue high concept, high craft and purposeful technology. Neither simplicity nor complexity is inherently superior. Use sophisticated imagery, cinematography, animation, sound and technology wherever they improve comprehension, engagement, resonance or retention. Beauty, atmosphere and immersion are legitimate contributions. Stop adding flourish when its marginal contribution no longer justifies distraction, cost or delay. Never let spectacle substitute for storytelling. Read [communicative intent and directorial craft](references/communicative-intent.md).
 
-## RC3 controlling execution policy — adaptive by default
+## Controlling execution policy — adaptive by default
 Animated Explainer Studio (formerly Creative Studio) is a creative production harness, not a renderer. This policy supersedes any older instruction to use the portable renderer, canonical compiler or a particular backend for general production or system acceptance. Read [adaptive execution](convergence/ADAPTIVE-EXECUTION.md) before choosing a method. Choose the best feasible tools for the approved treatment, per shot and output; freely author purpose-built code, shaders, vector/browser compositions or hybrid assembly using existing authorised host capabilities. Use packaged helpers when useful, not as a ceiling or mandatory first attempt. A missing packaged primitive is not a system failure if an authorised adaptive implementation satisfies the brief and QA. Do not sacrifice cinematic craft to fit a schema. Preserve reproducible source, dependencies and truthful evidence for all routes. No user installation, unapproved external calls or paid actions. The strict packaged-renderer-only restriction applies exclusively to explicitly labelled component tests, not creative commissions or system tests. All original style, narration, factual, rights and approval gates remain controlling.
 
 ## v1.0 integration — one harness, evidence-based execution
