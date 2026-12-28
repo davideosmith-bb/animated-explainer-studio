@@ -117,3 +117,24 @@ class EffectiveLocalState(unittest.TestCase):
 
     def test_verified(self):
         self.check_state('usable',opt['requires'],{k:dict(state='verified') for k in opt['requires']})
+
+
+class JobHold(unittest.TestCase):
+    def test_prior_job_overrides_fresh_claim(self):
+        for changes in (dict(failure=True), dict(job_alias="K19", job_status="failed"),
+                        dict(charge_status="unknown")):
+            result = review(dict(proposal, **changes), limits, now)
+            self.assertEqual(result["next"], "hold")
+            self.assertFalse(result["approved"])
+            self.assertIn("no automatic retry", result["prior_job"]["warning"])
+
+    def test_match_keeps_job_during_local_reprobe(self):
+        remote = dict(opt, id="remote", external=True, authenticated=False,
+                      failure=True, job_alias="K19")
+        caps = {k:dict(state="verified") for k in opt["requires"]}
+        with patch("review.discover", return_value=dict(evidence=dict(checks=caps))):
+            result = match(dict(task=dict(session="fixture", operation="draw"),
+                                options=[remote, opt]))
+        self.assertFalse(result["approved"])
+        self.assertEqual(result["local_probe_matches"], ["local"])
+        self.assertEqual(result["options"][0]["prior_job"]["job_alias"], "K19")
