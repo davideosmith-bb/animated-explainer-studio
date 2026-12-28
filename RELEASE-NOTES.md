@@ -1,5 +1,11 @@
 # Animated Explainer Studio
 
+## 1.3.1 · Installation and discovery · 28 December 2026
+
+- Renamed the bundled project template to project-metadata.json so the Skills CLI keeps it. Existing project files need no migration.
+- Added CLI installation, release checks, agent discovery links and task descriptions. The rendering workflow is unchanged.
+- Use a clean installation and verify the project template before starting a new production.
+
 ## 1.3.0 · Creative tools and documentary scenes · 27 December 2026
 
 - Start with what viewers should understand or feel. Compare the strongest available local approach with any benefit from an external tool. Recheck connected capabilities when the environment changes.

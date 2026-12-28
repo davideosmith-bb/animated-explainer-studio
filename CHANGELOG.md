@@ -1,5 +1,11 @@
 # Animated Explainer Studio change log
 
+## 1.3.1 · Installation and discovery · 28 December 2026
+
+- Renamed the bundled project template to project-metadata.json so the Skills CLI keeps it. Existing project files need no migration.
+- Added CLI installation, release checks, agent discovery links and task descriptions. The rendering workflow is unchanged.
+- Use a clean installation and verify the project template before starting a new production.
+
 ## 1.3.0 · 27 December 2026
 
 - Added optional capability assessment and local probe matching. Missing proof leaves a route unknown. A failed required local check marks it unavailable.
