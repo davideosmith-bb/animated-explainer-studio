@@ -16,6 +16,9 @@ def check(root):
     if template not in entry or not json.loads((root/template).read_text())['title']:
         raise ValueError('Missing project template or reference')
     files=inventory(root)
+    for ref in re.findall(r"(?<![\w/-])(?:[\w.-]+/)+[\w.-]+[.]md\b", entry):
+        if ref not in files:
+            raise ValueError("Missing guidance file: " + ref)
     if any(Path(f).name=='metadata.json' for f in files):
         raise ValueError('The Skills CLI filters metadata.json')
     return files
