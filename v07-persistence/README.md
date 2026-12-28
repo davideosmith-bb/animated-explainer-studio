@@ -1,6 +1,8 @@
 # Creative Studio v0.7 — Integrated persistence
 This integrated release retains the accepted RC3 creative policy and adds persistence hardening.
 
+Copy [the project template](templates/project-metadata.json) outside the skill folder. Supply the completed copy with --metadata. Existing project metadata and snapshots remain valid.
+
 ## Quick start (Python 3.11+; standard library only)
 From this folder:
 ```
