@@ -1,10 +1,20 @@
-# Animated Explainer Studio 1.3.1
+# Animated Explainer Studio 1.3.2
 
-**The Opportunity Lab · 28 December 2026 · Installation and discovery**
+**The Opportunity Lab · 28 December 2026 · Creative Direction and Production Resilience**
 
 Use a capable AI assistant to turn a source, brief or dataset into an animated explanation. Keep the code and assets so you can revise the story later. This skill includes production guidance, example renderers and tools for checking and preserving projects. The host supplies the AI and execution environment.
 
 [Watch the 12-second example](https://aes.opportunitylab.co/shortlist.mp4) · [Send feedback](https://www.instagram.com/the_opportunity_lab/)
+
+## Choose a story and a visual treatment
+
+Try an open brief.
+
+> Explain why a smaller increase can still leave a shopper paying more. Offer three ways to tell the story. Explain why each could work, and let me choose the story before showing me visual samples.
+
+Already have an approved script? Supply it directly. For hands-off direction, explicitly delegate both story and visual selection. You can combine ideas or request a revision. Authorisation to spend, transfer assets or publish remains separate.
+
+If a clip is missing, ask the Studio to preserve completed scenes, report outstanding job and charge status, and assess a local substitute. See [creative choices](references/creative-choice.md) and [recovery](references/production-recovery.md).
 
 ## Install with the Skills CLI
 
@@ -28,7 +38,7 @@ See the [capability review](v10-integration/OPTIONS.md) and [documentary guide](
 
 ## Try Living Sketch
 
-[Download the skill ZIP](https://aes.opportunitylab.co/Animated-Explainer-Studio-v1.3.1.zip) and attach it in a file-enabled session with code execution. Try this prompt.
+[Download the skill ZIP](https://aes.opportunitylab.co/Animated-Explainer-Studio-v1.3.2.zip) and attach it in a file-enabled session with code execution. Try this prompt.
 
 > Read SKILL.md. Use Living Sketch for a 12-second silent animation of a Barbadian chattel house at Christmas. I approve coloured ink on cream paper. Let the Christmas lights twinkle at the end. Render a 1280 × 720 MP4 at 24 fps and return the editable source.
 
@@ -38,7 +48,7 @@ For a portrait of your own family, pet or home, provide clear photos and identif
 
 ## Start with a working example
 
-[Download Animated-Explainer-Studio-v1.3.1.zip](https://aes.opportunitylab.co/Animated-Explainer-Studio-v1.3.1.zip). Confirm that SKILL.md and manifest.json both identify 1.3.1. A GitHub source archive has an extra enclosing directory. Use the skill ZIP for root-level imports.
+[Download Animated-Explainer-Studio-v1.3.2.zip](https://aes.opportunitylab.co/Animated-Explainer-Studio-v1.3.2.zip). Confirm that SKILL.md and manifest.json both identify 1.3.2. A GitHub source archive has an extra enclosing directory. Use the skill ZIP for root-level imports.
 
 - In a file-enabled ChatGPT or Claude session with code execution, attach the ZIP if allowed. Ask the assistant to unpack it in a fresh workspace and read SKILL.md. For a custom skill importer, follow its folder requirements. If it requires a parent directory, put the contents inside animated-explainer-studio and zip that folder.
 - In a coding agent such as Codex or Claude Code, unpack into a new project directory. Open that directory and ask the agent to read SKILL.md. This works as a project brief without a global install.

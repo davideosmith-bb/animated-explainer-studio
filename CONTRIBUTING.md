@@ -17,7 +17,7 @@ The next priorities are verifying imports with users on different hosts, fixing 
 
 ## 1.2 RC2 checks
 
-Use a new directory for the audio test. Run `python3 v10-integration/documentary_smoke.py audio-check` and `python3 scripts/test_documentary.py`. The latter is already included in the six-suite regression command. Count it only once. Expect 318 total checks with no failures, skips or timeouts. Inspect the returned result and run package-check against the actual ZIP. Check host import separately. Document missing prerequisites, creative defects and when a human actually listened.
+Use a new directory for the audio test. Run `python3 v10-integration/documentary_smoke.py audio-check` and `python3 scripts/test_documentary.py`. The latter is already included in the six-suite regression command. Count it only once. The historical 1.2 RC2 count was 318. For this revision use the actual suite totals and record failures, skips and timeouts separately. Inspect the returned result and run package-check against the actual ZIP. Check host import separately. Document missing prerequisites, creative defects and when a human actually listened.
 
 ## Release installation test
 
@@ -29,3 +29,8 @@ python3 "$AES_ROOT/scripts/check_install.py" .agents/skills/animated-explainer-s
 ```
 
 Repeat with the public GitHub source after publication. Run the README example and persistence tests in the installed copy. Refresh the official ZIP, checksums, agent catalogues, evidence and links. Retain prior published ZIPs and dated evidence. Check directory visibility separately from direct discovery.
+
+
+## Candidate checks
+
+Compare the 16 combinations of prior failure and current visibility, freshness, suitability and authentication. Retain the independent local candidate and verify no authorisation is granted. Test open and supplied stories, delegated selection and an inherited missing shot. Only distribute an immutable archive after version, full file inventory, regression, smoke and project-scoped installation checks. Refresh both public catalogues, website, release and discovery records together upon promotion.
