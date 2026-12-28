@@ -1,5 +1,16 @@
 # Animated Explainer Studio
 
+## 1.3.2 · Creative Direction and Production Resilience · 28 December 2026
+
+- Check that the preferred story contains its own evidence. Include the three referenced acceptance guides and validate local Markdown paths in the skill entry.
+
+- Explore different ways to change the viewer’s understanding. Offer concise reasons for each credible option. Users can choose a story before the rendered visual samples, combine ideas, delegate or supply their own direction.
+- Reuse ranked reserve ideas when options overlap. Independent agents and reassignment are optional. One conversational session can use the same editorial check.
+- Keep a reconciliation warning visible alongside current availability and login advice when a previous job is uncertain. Save private job evidence in the project. The optional helper remains stateless and advisory.
+- Preserve verified segments, check both joins of a replacement and identify the exact revision checked. Distinguish work in progress, review-ready output and verified delivery.
+
+No new mandatory dependency, automatic submission or automatic upgrade. Keep existing projects pinned to their recorded version.
+
 ## 1.3.1 · Installation and discovery · 28 December 2026
 
 - Renamed the bundled project template to project-metadata.json so the Skills CLI keeps it. Existing project files need no migration.

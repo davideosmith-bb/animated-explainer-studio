@@ -23,6 +23,21 @@ Mint a new session per discovery. Use an independent ID per route including acco
 
 Rank matching options by contribution to the shot, editability, quality risk, time, cost, exposure and resource use. Present meaningful differences, including an agreed local path. Honour explicit refusals and verified prior scoped permission. Before sending anything identify destination, material and digest, processing and retention, rights, expected result and alternatives. Obtain specific permission including upload even if quotation requires hosting. Separately verify current model, duration, aspect, quote, units, balance, maximum total and retry count before generation. Bind owner approval to those exact inputs and purpose. A combined decision may cover both gates. Recheck if terms change. No autonomous substitutions, replenishment or chargeable retries. Reconcile uncertain tasks by ID, never resubmit blindly. Save and inspect the authorised returned bytes promptly. If unavailable, preserve originals and use agreed fallback or hand off. No program here authenticates decisions, transfers assets or spends credits.
 
+## Preserve a pending job
+
+Keep the original provider ID and receipt in the authorised private project record. Never put credentials, raw provider IDs, customer details or temporary URLs into the helper. Use an opaque local alias linked to that record. The following simulated timeout adds fields to the affected option or paid request.
+
+    {"failure":true, "prior_submission":true, "job_alias":"K19",
+     "job_status":"unknown", "charge_status":"unknown"}
+
+Carry these fields forward on every probe, even when access disappears. For a missing route keep its option with `available:false`. The helpers are stateless. A missing record cannot be recovered from the host inventory. Keep unaffected alternatives on separate options. A verified, agreed local route may continue while remote work is on hold.
+
+- Use one to six uppercase letters, an optional hyphen and one to eight digits for the alias. Invalid aliases return null. The helper never echoes a raw job ID.
+- Record job status as pending, failed, cancelled, completed or unknown. Record charge status independently as pending, charged, not_charged, refunded or unknown. A missing response does not establish a failed job or a zero charge.
+- A failure flag, possible prior submission or job metadata keeps a separate `prior_job` warning alongside current access advice. The paid check also holds a conflicting request. Advice cannot authorise or execute anything.
+
+Use authorised read-only status and billing evidence to reconcile the original job. If access is lost, preserve the warning and report any open questions. Check for existing usable output before considering a replacement. Keep the receipt and outcome in the private handoff. Only assess a genuinely new request after resolving the old one and rechecking scope, permissions, cost and rights. Never clear a hold by simply omitting fields.
+
 ## Optional local verification
 
 Use the existing integration preflight once through `python v10-integration/review.py --discover WORKSPACE` to record PATH hints and real local probes. The host separately inspects its native tools and connected operations. A shell cannot infer account entitlements. Do not run probes outside an authorised workspace. Follow the existing delivery and route steps for a final deliverable.

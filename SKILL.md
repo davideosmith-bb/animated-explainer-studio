@@ -1,8 +1,8 @@
 ---
 name: animated-explainer-studio
-description: Turn PDF reports, datasets, articles, briefs and slide decks into animated explainer videos with editable source files. Use for animated maps, documentaries, data visualisation, training videos, narrated explainers, motion presentations, static graphics and Living Sketch (progressive drawing and colouring). Plan, render, inspect and revise with available tools. Rendering requires a capable host.
+description: Turn PDF reports, datasets, articles, briefs and slide decks into animated explainer videos with editable source files. Use for animated maps, documentaries, data visualisation, training videos, narrated explainers, motion presentations, static graphics and Living Sketch (progressive drawing and colouring). Compare narrative and visual treatments, render, check and recover missing scenes with available tools. Rendering requires a capable host.
 metadata:
-  version: '1.3.1'
+  version: '1.3.2'
   status: release
 ---
 # Animated Explainer Studio
@@ -38,7 +38,7 @@ Read [integrated operating guide](v10-integration/README.md). Verify actual host
 
 ## Ordered production lifecycle
 0. **Communicative intent:** record audience, current understanding, desired understanding, feeling, relevance and recall; define observable audience questions and a production contract. Separate conceptual direction from the directorial treatment that creates a viewing experience.
-1. **Narrative:** define the audience's initial belief, desired understanding/action, thesis, tension, turning point and resolution. Write a beat sheet; choose images that communicate what words alone cannot. Do not inherit a deck's slide order. See [narrative director](roles/narrative-director.md).
+1. **Narrative:** define the audience's initial belief, desired understanding/action, thesis, tension, turning point and resolution. Write a beat sheet; choose images that communicate what words alone cannot. Do not inherit a deck's slide order. See [narrative director](roles/narrative-director.md). When the story is open, use [creative choice](references/creative-choice.md) to compare how viewers reach the intended conclusion before locking the treatment.
 2. **Directorial treatment and art direction:** plan anticipation, progressive revelation, spatial continuity, editorial rhythm and payoff. Prefer persistent visual worlds, semantic motif evolution and meaningful bookends when appropriate. Do not require these devices in every film. Choose richness by communicative contribution, not complexity for its own sake. define a coherent visual world, motif, typography, palette, scale, material and visual grammar. Cast each core concept to a distinct recognisable image/object and behaviour. Use actual geography, authentic landmark references, accurate data and authorised evidence. Create an asset register with provenance and rights. Build several composed style frames before animating. See [art director](roles/art-director.md).
 2a. **Comparative style selection (mandatory):** execute G-STYLE/Q13 before detailed production; obtain explicit selection or specific delegation. See the controlling section below.
 3. **Cinematography:** plan a shot sequence with entering/exiting states, focal point, camera purpose, reveal order, continuity, holds and audio anchors. Show causality, use reframing to reveal meaning, keep the camera still when needed. See [cinematographer](roles/cinematographer.md).
@@ -80,6 +80,7 @@ Before detailed production, determine how the user will use the artifact. If the
 - Q10: narration acquisition and timing contract (human narration cannot be fitted to a locked film by default).
 - Q11: capability and deliverable contract (a generated shot is not a film; no unapproved paid/external action).
 - Q12: directorial and audience review (no claim of demonstrated engagement without human evidence; distinguish draft review from release approval).
+- Before handoff, follow [recovery and completion](references/production-recovery.md). Verify the exact revision and identify any incomplete work. If a job stalls or a shot is missing, use that same guide before any retry.
 For host limitations, give a labelled executable handoff, not fictional execution. When handed an approved treatment, preserve its central concept and emotional progression; translate it into shot-level staging, edit and sound, documenting substantive deviations. See the reference cases and PB10–PB12.
 
 
