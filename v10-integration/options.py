@@ -1,6 +1,7 @@
 """Offline decision aid. Does not authorise, execute, or verify remote claims."""
 import json
 import math
+import re
 import sys
 from shutil import which
 
@@ -16,7 +17,35 @@ def amount(n):
     return type(n) in (float, int) and 0 <= n < 1e15 and math.isfinite(n)
 
 
+def prior_job(record):
+    """Keep job evidence independent of current access. Never echo raw receipts."""
+    if (record.get("failure", False) is False
+            and record.get("prior_submission", False) is False
+            and not any(k in record for k in ("job_id", "job_alias", "job_status", "charge_status"))):
+        return None
+    alias = record.get("job_alias")
+    if not isinstance(alias, str) or not re.fullmatch(r"[A-Z]{1,6}-?[0-9]{1,8}", alias):
+        alias = None
+    status = record.get("job_status")
+    charge = record.get("charge_status")
+    return dict(job_alias=alias,
+                job_status=status if status in ("pending", "failed", "cancelled", "completed") else "unknown",
+                charge_status=charge if charge in ("pending", "charged", "not_charged", "refunded") else "unknown",
+                warning="stop and reconcile job, output and charge before any new submission, no automatic retry")
+
+
 def assess(task, option):
+    """Keep the two-value interface, including the warning for direct callers."""
+    state, reason = _route(task, option)
+    job = prior_job(option)
+    if job:
+        if state in ("usable", "expenditure"):
+            state = "unavailable"
+        reason = job["warning"] + ". Current route: " + reason
+    return state, reason
+
+
+def _route(task, option):
     """Classify a single operation on one provider. Every field is advisory."""
     u = "unknown"
     if not option.get("id") or not task.get("operation"):
@@ -31,7 +60,7 @@ def assess(task, option):
     if option.get("authenticated") is False:
         return "authorisation", "authenticate"
     if option.get("failure") is True:
-        return "unavailable", "stop and reconcile task, no automatic retry"
+        return "unavailable", "failure reported"
     if option.get("output") is False:
         return "unavailable", "output inaccessible"
     if not all(option.get(k) is True for k in ("fit","authenticated","output")):
@@ -68,7 +97,11 @@ def plan(record):
         if opt["id"] in seen:
             raise ValueError("duplicate operation id")
         seen.add(opt["id"])
-        rows.append(dict(id=opt["id"], state=state, reason=reason))
+        row = dict(id=opt["id"], state=state, reason=reason)
+        job = prior_job(opt)
+        if job:
+            row["prior_job"] = job
+        rows.append(row)
     return dict(options=rows, local_candidates=[r["id"] for r in rows
                 if r["state"]=="usable"], approved=False,
                 fallback="Use agreed local treatment if verified, otherwise preserve original and hand off.")

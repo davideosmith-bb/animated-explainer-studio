@@ -8,7 +8,7 @@ import re
 import sys
 import tempfile
 from pathlib import Path
-from options import amount, inventory, plan
+from options import amount, inventory, plan, prior_job
 
 PIN = re.compile(r"[0-9a-f]{64}")
 FIELDS = ("session", "provider", "account_alias", "model", "operation",
@@ -44,10 +44,14 @@ def review(request, limits, now):
     for key, row in (("balance", request), ("ceiling", limits)):
         if not amount(cost) or not amount(row.get(key)) or cost > row[key]:
             issues.append("check cost against " + key)
-    if request.get("prior_submission") is not False:
+    job = prior_job(request)
+    if request.get("prior_submission") is not False or job:
         issues.append("reconcile previous or unknown job state")
-    return dict(approved=False, issues=issues,
-                next="hold" if issues else "independent owner-scope and host check")
+    result = dict(approved=False, issues=issues,
+                  next="hold" if issues else "independent owner-scope and host check")
+    if job:
+        result["prior_job"] = job
+    return result
 
 
 def discover(workspace):
