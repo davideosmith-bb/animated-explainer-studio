@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- AES:single-scene -->
+<title>Illustrative fare</title>
+<style>body{margin:0;background:#fff5dd;font:1rem system-ui;color:#262039}svg{width:100%;height:auto;display:block}button,p{margin:1rem}button:focus-visible{outline:3px solid #205b68;outline-offset:4px}button{font:inherit;background:#262039;color:white;border:0;padding:.6rem 1rem}</style>
+<main><div id="art" aria-hidden="true"></div><button hidden>Play</button><p>__AES_FALLBACK__</p></main>
+<script>
+const data=__AES_DATA__;
+function frame(t,mobile=false){
+ const row=data.scenes[0], {fare,rider}=row;
+ if(!(Number.isFinite(fare)&&Number.isFinite(rider)&&rider>=0&&fare>=rider&&fare>0))throw Error('Check fare');
+ const ratio=rider/fare, q=Math.min(1,t/(row.duration*.54)), progress=q*q*(3-2*q);
+ const h=mobile?586:540,w=mobile?520:960,bar=w-96;
+ const text=(x,y,txt,font=34)=>`<text x="${x}" y="${y}" font-family="DejaVu Sans" font-size="${font}" fill="#262039">${txt}</text>`;
+ const money=n=>'$'+n.toFixed(2);
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><rect width="100%" height="100%" fill="#fff5dd"/>
+ ${text(48,80,'ONE JOURNEY    /    EXAMPLE',mobile?24:22)}${text(48,180,'Fare   '+money(fare),mobile?48:68)}
+ <rect x="48" y="240" width="${bar}" height="78" fill="#e3dac8"/>
+ <rect x="${48+bar*ratio*(1-progress)}" y="240" width="${bar*ratio*progress}" height="78" fill="#205b68"/>
+ <rect x="${48+bar*ratio}" y="240" width="${bar*(1-ratio)*progress}" height="78" fill="#d9693d"/>
+ <rect x="48" y="388" width="30" height="30" fill="#205b68"/>${text(92,415,'Rider  '+money(rider))}
+ <rect x="${mobile?48:494}" y="${mobile?480:388}" width="30" height="30" fill="#d9693d"/>${text(mobile?92:538,mobile?507:415,'Public fund  '+money(fare-rider),29)}</svg>`;
+}
+</script><script>
+const b=document.querySelector('button'),a=document.querySelector('#art'),end=data.scenes[0].duration;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let time=end,job=0,origin=0;
+function show(t){time=Math.max(0,Math.min(t,end));a.innerHTML=frame(time,innerWidth<680)}
+function stop(){cancelAnimationFrame(job);job=0}
+window.seek=t=>{stop();show(t);b.textContent=time===end?'Replay':'Play'};
+function tick(now){show((now-origin)/1000);if(time>=end){seek(end);return}job=requestAnimationFrame(tick)}
+b.onclick=()=>{
+ if(job){seek(time);b.textContent='Resume';return}
+ if(time>=end)show(0);
+ origin=performance.now()-time*1000;b.textContent='Pause';job=requestAnimationFrame(tick);
+};
+onresize=()=>show(time);
+reduced.onchange=()=>{if(reduced.matches)seek(end)};
+show(end);b.hidden=false;
+</script></html>
