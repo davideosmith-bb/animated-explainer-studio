@@ -1,5 +1,14 @@
 # Animated Explainer Studio
 
+## 1.4.0 · Presentation components and web-native animation
+
+- Select scenes from a supported editable project for reuse in presentations and online lessons. Keep original files and retain a still for discussion.
+- Use the optional component adapter to render reviewed SVG artwork as a local browser animation, silent H.264 clip or poster. A separately requested GIF can repeat a short diagram.
+- Revise the saved source and create new outputs in a fresh folder. Use the build record to check which inputs and assets were used.
+- Try the illustrative fare split in the [component guide](v14-components/README.md). The text alternative preserves the figures even when scripts are unavailable.
+
+Existing projects need no migration. A finished video alone cannot recover editable shapes. Audio edits and custom artwork still require review. Run only trusted templates. A Google Slides video needs a permitted Drive copy. Verify playback in the intended application.
+
 ## 1.3.2 · Creative Direction and Production Resilience · 28 December 2026
 
 - Check that the preferred story contains its own evidence. Include the three referenced acceptance guides and validate local Markdown paths in the skill entry.
