@@ -1,6 +1,6 @@
-# Animated Explainer Studio 1.3.2
+# Animated Explainer Studio 1.4.0
 
-**The Opportunity Lab · 28 December 2026 · Creative Direction and Production Resilience**
+**The Opportunity Lab · Presentation components and web-native animation**
 
 Use a capable AI assistant to turn a source, brief or dataset into an animated explanation. Keep the code and assets so you can revise the story later. This skill includes production guidance, example renderers and tools for checking and preserving projects. The host supplies the AI and execution environment.
 
@@ -15,6 +15,14 @@ Try an open brief.
 Already have an approved script? Supply it directly. For hands-off direction, explicitly delegate both story and visual selection. You can combine ideas or request a revision. Authorisation to spend, transfer assets or publish remains separate.
 
 If a clip is missing, ask the Studio to preserve completed scenes, report outstanding job and charge status, and assess a local substitute. See [creative choices](references/creative-choice.md) and [recovery](references/production-recovery.md).
+
+## Try a component
+
+> Take the second and third scenes of my training film. Keep the comparison and conclusion together. Give me an offline slide clip, a closing still and a phone-friendly animated diagram for the intranet. Preserve my originals and explain how to replace a label.
+
+Use the [component guide](v14-components/README.md) to try the bundled fictional fare example. Keep production code alongside the editable source. Run only reviewed templates. No platform, hosted service or second agent is required. Older projects retain their existing renderers. A saved movie alone cannot supply editable layers.
+
+Extract the release ZIP into a fresh private folder. Verify the checksum against the published release checksum, compare versions in SKILL.md and manifest.json, and run `python3 scripts/check_install.py` from that folder. To roll back, return to the separate prior installation and original project snapshot.
 
 ## Install with the Skills CLI
 
@@ -38,7 +46,7 @@ See the [capability review](v10-integration/OPTIONS.md) and [documentary guide](
 
 ## Try Living Sketch
 
-[Download the skill ZIP](https://aes.opportunitylab.co/Animated-Explainer-Studio-v1.3.2.zip) and attach it in a file-enabled session with code execution. Try this prompt.
+Attach the release ZIP in a file-enabled session with code execution. Try this prompt.
 
 > Read SKILL.md. Use Living Sketch for a 12-second silent animation of a Barbadian chattel house at Christmas. I approve coloured ink on cream paper. Let the Christmas lights twinkle at the end. Render a 1280 × 720 MP4 at 24 fps and return the editable source.
 
@@ -48,7 +56,7 @@ For a portrait of your own family, pet or home, provide clear photos and identif
 
 ## Start with a working example
 
-[Download Animated-Explainer-Studio-v1.3.2.zip](https://aes.opportunitylab.co/Animated-Explainer-Studio-v1.3.2.zip). Confirm that SKILL.md and manifest.json both identify 1.3.2. A GitHub source archive has an extra enclosing directory. Use the skill ZIP for root-level imports.
+Confirm that SKILL.md and manifest.json both identify 1.4.0.
 
 - In a file-enabled ChatGPT or Claude session with code execution, attach the ZIP if allowed. Ask the assistant to unpack it in a fresh workspace and read SKILL.md. For a custom skill importer, follow its folder requirements. If it requires a parent directory, put the contents inside animated-explainer-studio and zip that folder.
 - In a coding agent such as Codex or Claude Code, unpack into a new project directory. Open that directory and ask the agent to read SKILL.md. This works as a project brief without a global install.

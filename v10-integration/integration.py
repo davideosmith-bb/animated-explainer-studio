@@ -131,6 +131,7 @@ def route_options(plan, report):
 def run_regression(seconds=180):
     if type(seconds) is not int or seconds<1: raise ValueError('Invalid timeout')
     suites=[('creative',['-m','unittest','discover','-s','scripts','-p','test*.py']),('layout',['scripts/self_test.py']),('persistence',['-m','unittest','discover','-s','v07-persistence/tests']),('reuse',['-m','unittest','discover','-s','v08-reuse/tests']),('portability',['-m','unittest','discover','-s','v09-portability/tests']),('integration',['-m','unittest','discover','-s','v10-integration/tests'])]
+    suites.append(('components',['v14-components/test_components.py']))
     results=[]
     for name,args in suites:
         start=time.monotonic()

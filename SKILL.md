@@ -1,13 +1,15 @@
 ---
 name: animated-explainer-studio
-description: Turn PDF reports, datasets, articles, briefs and slide decks into animated explainer videos with editable source files. Use for animated maps, documentaries, data visualisation, training videos, narrated explainers, motion presentations, static graphics and Living Sketch (progressive drawing and colouring). Compare narrative and visual treatments, render, check and recover missing scenes with available tools. Rendering requires a capable host.
+description: Turn PDF reports, datasets, articles, briefs and slide decks into animated explainer videos with editable source files. Use for animated maps, documentaries, data visualisation, training videos, narrated explainers, motion presentations, reusable scenes, browser-native animations, static graphics and Living Sketch (progressive drawing and colouring). Compare narrative and visual treatments, render, check and recover missing scenes with available tools. Rendering requires a capable host.
 metadata:
-  version: '1.3.2'
+  version: '1.4.0'
   status: release
 ---
 # Animated Explainer Studio
 
 Check the installed manifest against this entry before production. Record the installed version in the project handoff. If files disagree, use a clean matching package. Preserve prior projects and their recorded versions. Check https://aes.opportunitylab.co/skill.json for upgrades when online and authorised. Never silently upgrade a pinned project.
+
+For slide assets, scene extraction, embedded motion, standalone diagrams or web animation, read the [optional component guide](v14-components/README.md). Confirm the use context, select only requested scenes and formats, and recheck the premise, pacing and useful final state. Preserve editable originals. Review all executable artwork and asset rights before rendering. Never assume native editable objects, application playback or automatic conversion of older projects. Include local fallback and explain any flattening. Use the manifest presentation-web-adapter entry for examples, optional tools and limits. Compare quantitative claims against static text, reveal labels and final frames. For revisions rebuild affected outputs into a fresh folder, refresh embedded copies, and verify the changed information in every derivative.
 
 First name what the audience should see or feel and what existing assets or local methods leave unresolved, if anything. At intake and after material environment changes follow [capability review](v10-integration/OPTIONS.md) alongside the existing probes. No approval is implied.
 

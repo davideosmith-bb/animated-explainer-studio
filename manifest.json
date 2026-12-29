@@ -1,10 +1,10 @@
 {
   "name": "animated-explainer-studio",
-  "version": "1.3.2",
+  "version": "1.4.0",
   "components": [
     {
       "name": "core",
-      "version": "1.3.2",
+      "version": "1.4.0",
       "entry": "SKILL.md"
     },
     {
@@ -55,6 +55,33 @@
       "cli": "v10-integration/integration.py",
       "tests": "v10-integration/tests",
       "creative_policy_effect": "additive; no renderer preference"
+    },
+    {
+      "name": "presentation-web-adapter",
+      "version": "1.4.0",
+      "entry": "v14-components/README.md",
+      "cli": "v14-components/component.py",
+      "optional": true,
+      "formats": [
+        "subset",
+        "web",
+        "poster",
+        "mp4"
+      ],
+      "tests": "v14-components",
+      "example": "v14-components/example/source.json",
+      "template": "v14-components/example/template.html",
+      "optional_loop": "v14-components/loop.py",
+      "runtime": {
+        "web": "Python standard library",
+        "poster": "Node and sharp",
+        "mp4": "Node, sharp and FFmpeg with libx264"
+      },
+      "limitations": [
+        "silent capture",
+        "reviewed executable templates only",
+        "no automatic legacy-to-web conversion"
+      ]
     }
   ],
   "required_external_renderer": null,

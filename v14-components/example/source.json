@@ -1,0 +1,23 @@
+{
+  "title": "Who pays the fare?",
+  "scenes": [
+    {
+      "id": "fare",
+      "title": "Who pays the fare?",
+      "duration": 5,
+      "description": "Illustrative example. The rider and a public fund split the cost of one journey.",
+      "fare": 5,
+      "rider": 3,
+      "split_summary": {
+        "total": "fare",
+        "part": "rider",
+        "labels": [
+          "Fare",
+          "Rider",
+          "Public fund"
+        ],
+        "unit": "$"
+      }
+    }
+  ]
+}
