@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which room was busiest?</title>
+<!-- AES:single-scene -->
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#fcf7eb;color:#123442;font:1.08rem/1.5 system-ui}main{max-width:53rem;margin:4vh auto;padding:0 4%}header{border-top:5px solid #123442;padding-top:.75rem;letter-spacing:.13em;font-size:.77rem;font-weight:700;color:#076555}h1{font:normal clamp(2rem,5vw,3.4rem)/1.08 Georgia,serif;margin:.55em 0 .28em}nav{display:flex;gap:.2rem;flex-wrap:wrap}button{background:transparent;color:inherit;border:1px solid #123442;border-radius:2rem;font:inherit;font-weight:600;font-size:1rem;padding:.65rem 1rem;cursor:pointer}button[aria-pressed=true]{background:#123442;color:white}button:focus-visible,summary:focus-visible{outline:3px solid #ad4000;outline-offset:3px}svg{display:block;width:100%;height:auto}summary{cursor:pointer;padding:1rem 0;font-weight:600}details{border-top:1px solid #adad9d}#answer{font-weight:600;color:#076555}noscript{display:block}
+</style>
+<main><header>CAMPUS NOTES &nbsp; / &nbsp; FICTIONAL DATA</header><h1>Which room was busiest?</h1>
+<p>A room can fill more of its schedule even if another room was used longer. Compare the share of available time with the hours actually used.</p>
+<nav hidden style="display:none" aria-label="Rank rooms by"><button aria-pressed="true">Share used</button><button aria-pressed="false">Hours used</button></nav>
+<div id="drawing" aria-hidden="true"></div><p id="answer" role="status"></p>
+<details open><summary>Check the figures</summary><div id="data">__AES_FALLBACK__</div></details></main>
+<script>
+const report=__AES_DATA__.scenes[0]
+function frame(t,mobile,mode=t>=3?1:0,progress=mode?(t-3)*1.7:t*1.7){
+ const list=mode?report.hours:report.rows,W=mobile?360:1280,H=mobile?103+list.length*71:720,
+ s=mobile?19:32,pad=mobile?6:58,axis=mode?report.axis:100,unit=mode?' h':'%',bar=W-2*pad,
+ y0=mobile?74:164,dy=mobile?71:Math.min(112,495/list.length),teal='#067865',ink='#123442'
+ function label(x,y,text,size=s,anchor='start',color=ink){return '<text x="'+x+'" y="'+y+'" font-size="'+size+'" text-anchor="'+anchor+'" fill="'+color+'" font-family="DejaVu Sans,sans-serif">'+text+'</text>'}
+ let v='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'"><rect width="100%" height="100%" fill="#fcf7eb"/>'
+ v+=label(pad,mobile?23:55,mode?'Hours used':'Share of time used',mobile?18:39)
+ v+=label(W-pad,mobile?23:55,report.month,mobile?16:27,'end',teal)
+ for(const f of [0,.5,1])v+=label(pad+f*bar,mobile?46:109,axis*f+unit,mobile?15:23,f==0?'start':f==1?'end':'middle')
+ list.forEach((r,i)=>{
+  const y=y0+dy*i,h=mobile?14:22,ratio=mode?r.used/axis:r.used/r.available
+  v+=label(pad,y,r.room,mobile&&r.room.length>12?15:s)+label(W-pad,y,mode?r.used+' h':r.pct,s,'end',teal)
+  const rect=(width,color)=>'<rect x="'+pad+'" y="'+(y+(mobile?9:12))+'" width="'+width+'" height="'+h+'" fill="'+color+'"/>'
+  v+=rect(bar,'#e5e2d1')+rect(bar*ratio,teal)
+  const reveal=Math.min(1,Math.max(0,progress-i*.08))
+  v+='<rect x="'+pad+'" y="'+(y-s)+'" width="'+bar+'" height="'+(s+h+14)+'" fill="#fcf7eb" opacity="'+(1-reveal)+'"/>'
+ })
+ const credit=report.provenance
+ v+=label(pad,H-15,credit.source,mobile?15:24,'start',teal)
+ v+=label(W-pad,credit.as_of?H-(mobile?36:47):H-15,credit.as_of?'As of '+credit.as_of:'Room-hours',mobile?15:24,'end',teal)
+ if(credit.as_of)v+=label(pad,H-(mobile?36:47),'Fictional data',mobile?14:20,'start',teal)
+ return v+'</svg>'
+}
+</script>
+<script>
+const buttons=[...document.querySelectorAll('button')],field=document.querySelector('#drawing'),answer=document.querySelector('#answer'),motion=matchMedia('(prefers-reduced-motion: reduce)')
+let current=0,raf
+function select(mode,animate=false){
+ cancelAnimationFrame(raf)
+ current=mode
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===mode))
+ answer.textContent=report.claims[mode]+" "+report.claims[1-mode]
+ const start=performance.now()
+ function draw(now){
+ const p=animate&&!motion.matches?(now-start)/230:2
+ field.innerHTML=frame(0,field.clientWidth<620,mode,p)
+ if(p<1.5)raf=requestAnimationFrame(draw)
+ }
+ draw(start)
+}
+buttons.forEach((b,i)=>b.onclick=()=>select(i,i!==current))
+window.onresize=motion.onchange=()=>select(current)
+select(0)
+document.querySelector('nav').style.display='flex'
+document.querySelector('nav').hidden=false
+document.querySelector('details').open=false
+</script></html>
