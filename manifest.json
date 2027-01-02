@@ -1,10 +1,10 @@
 {
   "name": "animated-explainer-studio",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "components": [
     {
       "name": "core",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "entry": "SKILL.md"
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "name": "presentation-web-adapter",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "entry": "v14-components/README.md",
       "cli": "v14-components/component.py",
       "optional": true,
@@ -81,6 +81,86 @@
         "silent capture",
         "reviewed executable templates only",
         "no automatic legacy-to-web conversion"
+      ]
+    },
+    {
+      "name": "interactive-steps",
+      "version": "1.5.0",
+      "entry": "v15-interactive/README.md",
+      "cli": "v15-interactive/explore.py",
+      "optional": true,
+      "tests": "v15-interactive",
+      "views": [
+        "steps",
+        "article"
+      ],
+      "article": "v15-interactive/article.html"
+    },
+    {
+      "name": "local-room-snapshots",
+      "version": "1.5.0",
+      "entry": "v15-data/README.md",
+      "cli": "v15-data/campus.py",
+      "optional": true,
+      "tests": "v15-data",
+      "article": true
+    },
+    {
+      "name": "bounded-control",
+      "version": "1.5.0",
+      "entry": "v15-control/README.md",
+      "cli": "v15-control/control.py",
+      "optional": true,
+      "tests": "v15-control"
+    },
+    {
+      "name": "interactive-scene",
+      "version": "1.5.0",
+      "entry": "v15-scene/README.md",
+      "cli": "v15-scene/build.py",
+      "optional": true,
+      "tests": "v15-scene",
+      "features": [
+        "object activation",
+        "ambient animation",
+        "reversible reset",
+        "sender preview",
+        "full pause and resume",
+        "tap invitation"
+      ],
+      "examples": [
+        "island",
+        "lantern",
+        "clock"
+      ]
+    },
+    {
+      "name": "chapter-player",
+      "version": "1.5.0",
+      "entry": "v15-player/README.md",
+      "cli": "v15-player/player.py",
+      "optional": true,
+      "tests": "v15-player",
+      "features": [
+        "timed source links",
+        "optional interactive diagram",
+        "restore playhead"
+      ],
+      "example": "v15-player/relief.html"
+    },
+    {
+      "name": "interactive-audio",
+      "version": "1.5.0",
+      "entry": "v15-audio/README.md",
+      "cli": "v15-audio/audio.py",
+      "optional": true,
+      "tests": "v15-audio",
+      "features": [
+        "timed speech",
+        "triggered speech",
+        "captions",
+        "background ducking",
+        "effects"
       ]
     }
   ],

@@ -1,11 +1,21 @@
 ---
 name: animated-explainer-studio
-description: Turn PDF reports, datasets, articles, briefs and slide decks into animated explainer videos with editable source files. Use for animated maps, documentaries, data visualisation, training videos, narrated explainers, motion presentations, reusable scenes, browser-native animations, static graphics and Living Sketch (progressive drawing and colouring). Compare narrative and visual treatments, render, check and recover missing scenes with available tools. Rendering requires a capable host.
+description: Turn PDF reports, datasets, articles, briefs and slide decks into animated explainer videos with editable source files. Use for animated maps, documentaries, data visualisation, training videos, narrated explainers, motion presentations, reusable scenes, interactive explanations, local snapshot revisions, browser-native animations, static graphics and Living Sketch (progressive drawing and colouring). Compare narrative and visual treatments, render, check and recover missing scenes with available tools. Rendering requires a capable host.
 metadata:
-  version: '1.4.0'
+  version: '1.5.0'
   status: release
 ---
 # Animated Explainer Studio
+
+**Optional interactive audio.** Ask what needs to be heard. Reuse authorised recordings and cue sheets. Check whether an existing film already carries the voice. Keep separate tracks when viewers need independent controls. Follow v15-audio/README.md to embed local narration, captions, effects and a background track. Require a viewer gesture for sound. Test interruption, silence, focus and transcript access. Recheck spoken claims, timings and captions after data revisions. Preserve the original silent path. Never spend credits or send recordings to a provider without approval.
+
+**From film to exploration.** When viewers need to test an assumption, reuse the movie and give one chapter an editable illustration. Start with the question, then identify what can change, which quantities must stay consistent and what the viewer should discover. See v15-player/README.md. Keep the original playhead, give the viewer a way back, test source links and disclose any reconstructed artwork. A local HTML fragment is executable code. Review it before packaging. Keep simple playback available.
+
+**Interactive scene.** For a greeting or object-triggered reveal, see v15-scene/README.md. Define the invitation, the object, the chain of changes and the resting state. Offer an equivalent button, stable stage, replay and reduced motion. Preview names as text. Sharing needs explicit user action. Keep the output private. For multi-scene films, use v15-player/README.md to map chapter times and object positions to supported explanations. Check whole-animation pause, source return and replay.
+
+**Article delivery.** Check the diagram at intermediate scroll positions in both directions, including after opening a question. For campus builds with --article, open OUTPUT/article.html for reading and OUTPUT/delivery/index.html for steps. In a new commission, clearly distinguish fixed examples from live amounts. Parent-page scrolling is experimental and is excluded from this package. Offer the standalone article when the host environment is unknown.
+
+Keep outputs private until sharing is authorised. For a viewer who needs time to reason, offer reversible steps and an accessible transcript using v15-interactive/README.md. For a local utilisation revision read v15-data/README.md, confirm source authority and units, and inspect every changed claim before delivery. Use --view article for a reading-led sequence or --article for an additional campus article. When the question concerns one changing quantity, follow v15-control/README.md. Establish units, limits, invariant and reset value. Review the model and check endpoints, intermediate values and static alternatives. Keep all enhancements optional. Never apply room-hour calculations to unrelated data. For scroll-driven stories retain complete readable prose and button navigation. Use the original linear workflow where control adds no value.
 
 Check the installed manifest against this entry before production. Record the installed version in the project handoff. If files disagree, use a clean matching package. Preserve prior projects and their recorded versions. Check https://aes.opportunitylab.co/skill.json for upgrades when online and authorised. Never silently upgrade a pinned project.
 
