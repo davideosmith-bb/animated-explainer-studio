@@ -1,0 +1,134 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@title</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fffcf4;color:#122f42;font:1.12rem/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+main{max-width:1300px;margin:auto;padding:clamp(12px,3.5vw,58px)}header{border-top:5px solid #176663;padding:1em 0}small,.num{font-weight:700;font-size:.85rem;color:#12615e;letter-spacing:.07em}
+h1,h2,h3{font:500 clamp(2rem,5.5vw,4.5rem)/1.05 Georgia,serif;margin:.3em 0}h2,h3{font-size:clamp(1.7rem,3.5vw,2.45rem)}
+p{max-width:60ch;margin:.7em 0}
+[hidden]{display:none!important}
+nav{flex-wrap:wrap;position:sticky;top:0;z-index:2;background:#fffcf4;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 4px;border-block:1px solid #b1c5c0}
+button,summary{cursor:pointer;min-height:46px;font:600 1rem/1.35 system-ui}
+button{padding:8px 16px;border:0;border-radius:6px;background:#135b58;color:white}
+button[aria-disabled=true]{background:#deebe5;color:#455862;cursor:default}
+:focus-visible{outline:3px solid #ae420f;outline-offset:3px}
+summary{padding:12px 0;color:#125e5b}
+details{border-top:1px solid #b1c5c0;margin:1em 0 0}
+#count{font-size:1rem;font-weight:600;text-align:center}
+#visual{position:sticky;top:var(--top);border-radius:9px;overflow:hidden;background:#122f42}
+#content{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(280px,1fr);gap:4%;align-items:start;margin-top:20px}
+svg{width:100%;display:block;height:auto}
+section{min-height:68vh;padding:16px 0 32px;border-top:4px solid #d8ded5}
+section[aria-current=step]{border-color:#b9491b}
+section:last-child{min-height:92vh}
+.inline{display:none}
+#content.stacked{display:block;max-width:680px;margin:14px auto}
+.stacked #visual{display:none}
+.stacked .inline{display:block;max-width:425px;margin:1em auto;border-radius:8px;overflow:hidden}
+.stacked section{min-height:0}
+.stacked section:last-child{padding-bottom:45vh}
+section,summary{scroll-margin-top:var(--top)}
+@media(max-width:560px){button{padding:8px 11px}#count{font-size:.95rem}}
+@media(prefers-reduced-motion:no-preference){.fresh{animation:appear .22s ease-out}@keyframes appear{from{opacity:.7}to{opacity:1}}}
+@media print{#content,nav{display:none}#text[hidden]{display:block!important}}
+</style>
+<main><header><small>@label</small><h1>@title</h1></header>
+<nav hidden aria-label="Read the article"><button id="back">Back</button><span id="count" role="status"></span><button id="next">Next</button></nav>
+<div id="text">@text</div>
+<div id="content" hidden><div id="visual" aria-hidden="true"></div><article></article></div>
+</main>
+<script>@drawing</script>
+<script>
+(()=>{
+'use strict';
+const states=@states, $=id=>document.getElementById(id),nav=document.querySelector('nav'),article=document.querySelector('article'),visual=$('visual');
+const rows=states.map((s,i)=>{
+ const row=document.createElement('section');
+ const add=(parent,tag,text='')=>{const node=document.createElement(tag);node.textContent=text;parent.append(node);return node};
+ add(row,'div','STEP '+(i+1)).className='num';
+ add(row,'h2',s.title);
+ add(row,'p',s.observation);
+ const img=add(row,'div');img.className='inline';img.setAttribute('aria-hidden','true');
+ const notes=add(row,'details');
+ add(notes,'summary',s.question);add(notes,'p',s.answer);
+ article.append(row);return row
+});
+let active=-1,stacked=false,top=0,failed=false;
+function fallback(){
+ failed=true;nav.hidden=true;$('content').hidden=true;$('text').hidden=false;
+}
+function picture(i,mobile){
+ const svg=frame(states[i].time,mobile);
+ if(typeof svg!=='string'||!svg.trimStart().startsWith('<svg'))throw Error('Missing drawing');
+ return svg
+}
+function choose(i,refresh=false){
+ if(failed||!Number.isInteger(i)||i<0||i>=states.length||(!refresh&&active===i))return;
+ active=i;
+ if(!stacked){
+  try{visual.innerHTML=picture(i,false)}catch(error){fallback();return}
+  if(!refresh)visual.firstElementChild.classList.add('fresh');
+ }
+ rows.forEach((row,j)=>row.setAttribute('aria-current',j===i?'step':'false'));
+ $('back').setAttribute('aria-disabled',String(i===0));
+ $('next').setAttribute('aria-disabled',String(i===states.length-1));
+ $('count').textContent='Step '+(i+1)+' of '+states.length
+}
+function jump(i){
+ if(failed||!Number.isInteger(i)||i<0||i>=rows.length)return;
+ choose(i);scrollBy(0,rows[i].getBoundingClientRect().top-top)
+}
+function sync(){
+ if(failed)return;
+ let n=0;
+ rows.forEach((row,i)=>{
+  const y=row.getBoundingClientRect().top;
+  const previousGone=i>0 && y<innerHeight-60 && rows[i-1].querySelector('details').getBoundingClientRect().bottom<=top;
+  if(y<=top+Math.max(12,innerHeight*.12)||previousGone)n=i
+ });
+ if(scrollY>0 && scrollY+innerHeight>=document.documentElement.scrollHeight-2)n=states.length-1;
+ choose(n)
+}
+function layout(){
+ top=nav.offsetHeight+16;
+ document.documentElement.style.setProperty('--top',top+'px');
+ const wide=innerWidth>=930;
+ $('content').classList.toggle('stacked',!wide);
+ if(wide)visual.innerHTML=picture(Math.max(0,active),false);
+ stacked=!wide||visual.offsetHeight+top>innerHeight-20;
+ $('content').classList.toggle('stacked',stacked);
+ rows.forEach((row,i)=>{
+  const host=row.querySelector('.inline');
+  if(!stacked){host.shadowRoot?.replaceChildren();return}
+  const scope=host.shadowRoot||host.attachShadow({mode:'open'});
+  scope.innerHTML='<style>svg{display:block;width:100%;height:auto}</style>'+picture(i,true)
+ });
+ if(stacked)visual.replaceChildren();
+ choose(Math.max(0,active),true)
+}
+function hash(){
+ const index=states.findIndex(s=>s.id===location.hash.slice(1));
+ jump(Math.max(0,index))
+}
+try{
+ nav.hidden=false;$('content').hidden=false;
+ layout();if(failed)return;$('text').hidden=true;
+ if(location.hash)hash();else sync()
+}catch(error){fallback();return}
+$('back').onclick=()=>jump(active-1);
+$('next').onclick=()=>jump(active+1);
+rows.forEach((row,i)=>row.addEventListener('focusin',()=>{
+ const r=row.querySelector('summary').getBoundingClientRect();
+ if(r.top<top||r.bottom>innerHeight)row.querySelector('summary').scrollIntoView({block:'center'});
+ choose(i)
+}));
+addEventListener('scroll',sync,{passive:true});
+let lastWidth=innerWidth;
+addEventListener('resize',()=>{
+ if(failed)return;
+ const retained=active,previous=stacked;try{layout()}catch(error){fallback();return}
+ if(scrollY>0&&(previous!==stacked||lastWidth!==innerWidth))jump(retained);else sync();
+ lastWidth=innerWidth
+});
+addEventListener('hashchange',hash)
+})();
+</script></html>
