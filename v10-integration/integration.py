@@ -132,6 +132,11 @@ def run_regression(seconds=180):
     if type(seconds) is not int or seconds<1: raise ValueError('Invalid timeout')
     suites=[('creative',['-m','unittest','discover','-s','scripts','-p','test*.py']),('layout',['scripts/self_test.py']),('persistence',['-m','unittest','discover','-s','v07-persistence/tests']),('reuse',['-m','unittest','discover','-s','v08-reuse/tests']),('portability',['-m','unittest','discover','-s','v09-portability/tests']),('integration',['-m','unittest','discover','-s','v10-integration/tests'])]
     suites.append(('components',['v14-components/test_components.py']))
+    suites.extend([('interactive',['v15-interactive/test_explore.py']),('snapshots',['v15-data/test_data.py'])])
+    suites.append(('controls',['v15-control/test_control.py']))
+    suites.append(('player',['v15-player/test_player.py']))
+    suites.append(('web-audio',['v15-audio/test_audio.py']))
+    suites.append(('scene',['v15-scene/test_scene.py']))
     results=[]
     for name,args in suites:
         start=time.monotonic()

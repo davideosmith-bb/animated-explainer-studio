@@ -1,0 +1,38 @@
+[
+  {
+    "id": "report",
+    "scene": "report",
+    "at": 2.3,
+    "title": "One report",
+    "observation": "Laptop B cannot open the library page. Nobody has tested A yet.",
+    "question": "What would make this a fair test?",
+    "answer": "Use the same page and Wi-Fi at about the same time. Change the laptop. That gives you a point of comparison."
+  },
+  {
+    "id": "compare",
+    "scene": "compare",
+    "at": 3.7,
+    "title": "Two results",
+    "observation": "On the same Wi-Fi, A opens the library page and B fails.",
+    "question": "Does this rule out an outage?",
+    "answer": "A reached the library, so a total outage is unlikely. A partial issue could still affect B. Which laptop would you check first?"
+  },
+  {
+    "id": "isolate",
+    "scene": "isolate",
+    "at": 1.5,
+    "title": "Next check",
+    "observation": "Compare B’s connection with A’s before assuming the library is down.",
+    "question": "Why look at B first?",
+    "answer": "B is the one that failed. Compare its connection with A’s. The test alone cannot tell you which setting, if any, is wrong."
+  },
+  {
+    "id": "confirm",
+    "scene": "confirm",
+    "at": 2.3,
+    "title": "Retest",
+    "observation": "After B reconnects, both laptops open the page.",
+    "question": "What did the retest prove?",
+    "answer": "Access returned on B after reconnecting. That confirms recovery on this test. It does not establish the original cause."
+  }
+]

@@ -1,5 +1,68 @@
 # Animated Explainer Studio
 
+## 1.5.0 · 2 January 2027 · Interactive explainers and dynamic data
+
+David Smith · The Opportunity Lab
+
+- Give readers reversible steps or a scroll-driven article. Let them vary a quantity in a reviewed model, compare outcomes and reset the diagram.
+- Update the fictional campus report from local CSV or JSON. Review changes to utilisation, rankings and claims before delivery. Other datasets require their own calculation model.
+- Animate a greeting or add chapters, timed hotspots, online references and an optional interactive illustration to an authorised film. Review the chapter map and test return to the saved position.
+- Embed local narration, effects, music and captions. Keep voice separate for independent control. Supply authorised recordings and a checked transcript.
+
+**Upgrade.** Extract into a fresh directory. Check the release checksum and run `python3 scripts/check_install.py`. Keep original sources and the earlier installation for rollback. Existing projects need no migration. The optional web tools require Python 3.11 or later. No new hosted service is required.
+
+**Known limitations.** Closely spaced hotspots may overlap on very short landscape screens. Keep named choices available and test both orientations. Check audio after a chapter jump, source return, captions and assistive technology on target devices. Live Firefox audio testing was inconclusive. Independent comprehension testing continues. Parent-page scrolling remains experimental and is excluded from this package.
+
+## Prior development records
+
+The following instructions and statuses apply only to their dated builds.
+
+## 1.5.0-rc.1 · 2 January 2027 · Private acceptance only
+
+Frozen v1.5 scope. Build an interactive SVG explanation, add a bounded control or article progression, revise a fictional room-hours snapshot, create a greeting or add chapters and optional local audio to a film. See the v15 guides. A supported film may come from outside AES. The chapter player accepts a reviewed map and one optional interactive illustration. The campus article labels total hours used and tests the wording. The custom model guide documents required function names.
+
+Keep v1.4.0 installed separately for production. Extract to a new directory and verify against the supplied digest. Retain the original project and assets. No migration required. Restore the original folder and snapshots to roll back.
+
+Physical source return, independent human comprehension and assistive technology review remain open. Live Firefox audio was inconclusive on the development host. Prior owner listening covered three unspecified browsers. Parent-page scrolling is experimental and excluded. No visual hotspot editor, multi-layer authoring, voice service, live 3D or Tutor integration is included.
+
+## 1.5.0-dev.8 · 31 December 2026 · Private
+
+Optional local HTML sound module with timed speech, interactive cues, captions, effects, looping background, automatic background attenuation and explicit sound controls. Existing silent productions and film exports remain available. Author separate clips to control speech independently of a baked-in soundtrack. Review transcripts and memory use on target devices. No hosted service, installation change or automatic publication. Retain dev.7 for rollback. See v15-audio/README.md.
+
+## 1.5.0-dev.7 · 31 December 2026 · Private
+
+Optional in-place diagram in one film chapter. The example lets viewers vary an illustrative fuel adjustment increase and select either party to inspect a share. Includes keyboard controls, explicit online evidence, replay, reset, a paused return and a separate resume action. No new required runtime or project migration. Existing chapter maps work unchanged. Retain dev.6 and source snapshots for rollback. Physical device and audience review remain open. No public promotion.
+
+## 1.5.0-dev.6 · 31 December 2026 · Private
+
+Greetings gain visible tap invitations and full playback pause and resume. Optional v15-player builds a local chapter timeline with seek, skip, object inspection, explicit online links and position recovery. No service or migration required. Keep dev.5 for rollback. Physical Opera, cross-engine acceptance of this revision and independent audience review remain open. No deployment.
+
+## 1.5.0-dev.5 · 30 December 2026 · Private
+
+Adds optional single-object activation, independent ambient and triggered motion, replay, reset and three original 2027 greetings. Each is editable and opens offline. Local files support named copies. Hosted links are conditional on a suitable authorised host. Earlier routes are unchanged. No new required service. No migration. Keep the previous installation for rollback.
+
+Multi-object linked budget exploration and real-device acceptance are open. No release or deployment.
+
+## 1.5.0-dev.4 · Private development build
+
+Article charts now advance when the previous explanation has scrolled away and the next observation is in view. The fictional fare example identifies the starting split and explains Reset. Successful campus builds with --article print the generated article path. Three new command-line tests cover this behaviour. Rebuild previous exports into a fresh directory to apply the changes. Preserve older files for rollback.
+
+Parent-page scrolling remains an experiment in Study 05. Standard articles use their own document scroll position. There is no new runtime dependency or host-site integration requirement. Existing steps remain the default. Physical phone acceptance and independent human comprehension are pending.
+
+## 1.5.0-dev.3 · Private development build
+
+Adds article export using existing states, optional campus article regeneration and single-quantity control export. Includes Wheels, Shadow and a local reviewed Fare example. See README.md for routes and checks. Existing step export remains the default. No new mandatory service or dependency. Host-page scrolling remains a separate study. Human evaluation is pending. Keep prior builds and source snapshots for rollback.
+
+## 1.5.0-dev.2 · Private development build
+
+Do not distribute. The public version remains 1.4.0. Keep this copy separate. No project conversion or new runtime service is required.
+
+- Use [interactive steps](v15-interactive/README.md) for a reviewed native SVG explanation. Compare the portal and shadow examples. Supply the step descriptions and choose when each observation is supported by the drawing.
+- Use [local data revision](v15-data/README.md) for the fictional room-hours example. Check rankings, ties, coverage, capacity, dated credits and editorial warnings. The calculation model is specific to room-hours.
+- Use Python 3.11 or later for the new web examples. The optional movie path retains existing capture dependencies. Previously supported routes remain available. Scroll-linked articles and distance controls are separate pilot work.
+- Run python -B scripts/check_install.py and python -B v10-integration/integration.py regression NEW_REPORT.json --timeout 180 on a clean copy. For a rollback return to the original installation and snapshots. Do not use public installation commands to install this build.
+
+
 ## 1.4.0 · Presentation components and web-native animation
 
 - Select scenes from a supported editable project for reuse in presentations and online lessons. Keep original files and retain a still for discussion.

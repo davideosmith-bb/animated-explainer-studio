@@ -1,0 +1,7 @@
+[
+ {"month":"2026-10","room":"North Hall","used":28,"available":100},
+ {"month":"2026-10","room":"Studio A","used":72,"available":80},
+ {"month":"2026-10","room":"West Lab","used":114,"available":150},
+ {"month":"2026-10","room":"Garden Room","used":48,"available":100},
+ {"month":"2026-10","room":"East Hall","used":80,"available":120}
+]

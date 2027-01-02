@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The changing shadow</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#122f42;color:#fff5dc;font:1.05rem/1.5 system-ui;max-width:1040px}svg{display:block;width:100%;height:auto}button{cursor:pointer;font:inherit;background:#ffcc71;color:#122f42;border:0;min-height:46px;padding:8px 20px;border-radius:5px;margin:12px 5%}button:focus-visible,summary:focus-visible{outline:3px solid white;outline-offset:3px}details{padding:0 5% 20px}summary{cursor:pointer;min-height:44px;padding:10px 0}
+</style>
+<main><div id="art" aria-hidden="true"></div><button hidden>Play</button><details open><summary>Read the explanation</summary>__AES_FALLBACK__</details></main>
+<script>
+const data=__AES_DATA__;
+function frame(t,mobile=false){
+ let s=data.scenes.at(-1),u=s.duration;
+ for(const row of data.scenes){if(t<row.duration){s=row;u=Math.max(0,t);break}t-=row.duration}
+ const safe=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
+ const ease=n=>{n=Math.min(1,Math.max(0,n));return n*n*(3-2*n)};
+ const W=mobile?600:1280,H=mobile?760:720,x=mobile?295:630,y=mobile?550:530,h=mobile?194:208;
+ const a=s.from+(s.to-s.from)*ease(u/2.8),angle=a*Math.PI/180,run=h/Math.tan(angle),end=x+run;
+ const length=mobile?190:146,sx=x-length*Math.cos(angle),sy=y-h-length*Math.sin(angle),q=s.id==='low'?ease(u/1.8):1;
+ const ink='#122f42',gold='#ffce77',paper='#fff7e3',mint='#93e8d7';
+ const text=(X,Y,v,n,c=paper,w=500,anchor='start')=>'<text x="'+X+'" y="'+Y+'" font-size="'+n+'" fill="'+c+'" font-weight="'+w+'" text-anchor="'+anchor+'">'+safe(v)+'</text>';
+ const left=mobile?30:62;
+ let v=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="Arial, Liberation Sans, sans-serif">
+ <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#092639"/><stop offset="1" stop-color="#2a6070"/></linearGradient></defs>
+ <rect width="100%" height="100%" fill="url(#sky)"/>
+ <path d="M0 ${y-28} Q${W*.25} ${y-136} ${W*.52} ${y-40} T${W} ${y-65} V${H}H0Z" fill="#256071"/>
+ <rect y="${y}" width="${W}" height="${H-y}" fill="#f4dfb9"/>`;
+ v+=text(left,45,'FIELD NOTES    /    LIGHT',mobile?23:25,mint,700)+text(left,108,s.title,mobile?43:60,paper,700);
+ for(let i=0;i<12;i++)v+=`<path transform="translate(${sx} ${sy}) rotate(${30*i})" d="M0 39V51" stroke="${gold}" stroke-width="4" stroke-linecap="round"/>`;
+ v+=`<circle cx="${sx}" cy="${sy}" r="29" fill="${gold}"/>
+ <path d="M${x} ${y-h} V${y} H${end}Z" fill="#102d42" opacity=".7"/>
+ <path d="M${sx} ${sy} L${end} ${y}" stroke-dasharray="${q*(length+Math.hypot(run,h))} 2000" stroke="${gold}" stroke-width="4" fill="none"/>
+ <path d="M${x} ${y-h} V${y}" stroke="${paper}" stroke-width="12"/>
+ <path d="M${x} ${y} H${end}" stroke="${ink}" stroke-width="13"/>
+ <path d="M${x+10} ${y-27} h17 v17" stroke="${mint}" stroke-width="3" fill="none"/>`;
+ if(q>.99)v+='<path d="M'+(end-47)+' '+y+' A47 47 0 0 1 '+(end-47*Math.cos(angle))+' '+(y-47*Math.sin(angle))+'" stroke="'+mint+'" stroke-width="4" fill="none"/>'+text(end+12,y-35,Number(a.toFixed(1))+'°',mobile?27:30,mint,700);
+ v+=text(x-24,y-h/2,'2 m',34,paper,700,'end');
+ for(let i=0;i<=4;i++)v+=`<path d="M${x+i*h/4} ${y+12}v${i%2?9:17}" stroke="${ink}" stroke-width="3"/>`;
+ v+=text(left,y+79,'Sun elevation',mobile?25:29,ink)+text(left,y+137,Number(a.toFixed(1))+'°',mobile?44:50,ink,700);
+ v+=text(x,y+79,'Shadow length',mobile?25:29,ink)+text(x,y+137,Number((2*run/h).toFixed(2))+' m',mobile?44:50,ink,700);
+ return v+'</svg>'
+}
+</script>
+<script>
+const art=document.querySelector('#art'),btn=document.querySelector('button'),motion=matchMedia('(prefers-reduced-motion: reduce)'),end=data.scenes.reduce((n,s)=>n+s.duration,0);
+let time=0,origin=0,job=0;
+function draw(t){time=Math.min(end,Math.max(0,t));art.innerHTML=frame(time,innerWidth<680)}
+function seek(t){cancelAnimationFrame(job);job=0;draw(t);btn.textContent=time===end?'Replay':time?'Resume':'Play'}
+function tick(now){if(now-origin>=1000*end){seek(end);return}draw((now-origin)/1000);job=requestAnimationFrame(tick)}
+btn.onclick=()=>{if(job)return seek(time);if(time===end)draw(0);origin=performance.now()-time*1000;job=requestAnimationFrame(tick);btn.textContent='Pause'};
+addEventListener('resize',()=>draw(time));
+motion.onchange=()=>{if(motion.matches)seek(end);btn.hidden=motion.matches;document.querySelector('details').open=motion.matches};
+seek(0);motion.onchange();
+</script></html>

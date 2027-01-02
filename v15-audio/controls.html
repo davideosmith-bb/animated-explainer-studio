@@ -1,0 +1,20 @@
+<style>
+#aes-audio{position:relative;box-sizing:border-box;width:100%;max-width:100%;padding:5px 7px;margin:6px auto;color:#fffaf0;background:#102f38;border-radius:10px;font:500 15px/1.35 system-ui,sans-serif;text-align:left;overflow-wrap:anywhere}
+#aes-audio [hidden]{display:none!important}
+#aes-audio>div{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+#aes-audio button,#aes-audio summary{font:600 14px/1.25 system-ui,sans-serif;min-height:44px;box-sizing:border-box;padding:7px 10px;color:#fffaf0;background:#204a53;border:1px solid #69969c;border-radius:7px;cursor:pointer;touch-action:manipulation}
+#aes-audio button[aria-pressed=true]{background:#ffe09c;color:#08272d;border-color:#ffe09c}
+#aes-audio :focus-visible{outline:3px solid #85f9ff;outline-offset:2px}
+#aes-audio label{display:flex;gap:8px;align-items:center;font:500 14px system-ui;flex-wrap:wrap}
+#aes-audio input{accent-color:#ffe09c;max-width:100%;width:95px;min-height:44px;margin:0}
+#aes-audio #aes-caption{display:block;min-height:2.7em;margin:4px auto 0;text-align:center}
+#aes-audio #aes-audio-status{font-size:14px;color:#ffda94}
+</style>
+<div id="aes-audio" role="group" aria-label="Audio and captions" hidden>
+<div><button type="button" id="aes-sound" aria-label="Sound" aria-pressed="false">Sound off</button>
+<button type="button" id="aes-cc" aria-label="Captions" aria-pressed="true">CC</button>
+<button type="button" id="aes-voice" aria-pressed="true">Voice</button>
+<button type="button" id="aes-bed" aria-pressed="true">Background</button>
+<label>Volume <input id="aes-volume" type="range" min="0" max="100" value="85"></label></div>
+<div id="aes-caption" aria-live="polite" aria-atomic="true"></div>
+<div role="status" id="aes-audio-status"></div></div>

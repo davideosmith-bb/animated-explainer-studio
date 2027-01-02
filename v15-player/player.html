@@ -1,0 +1,126 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>@@TITLE@@</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#061e24;color:#fff9e5;font:16px/1.4 system-ui,sans-serif;--accent:#ffda80;--muted:#b5d6ce}
+main{max-width:1220px;margin:auto;padding:clamp(10px,2vw,30px)}
+h1{font:normal clamp(1.65rem,4vw,3.1rem)/1.08 Georgia;margin:0 0 5px}
+small,#info,output{font-size:.85rem;color:var(--muted)}header{margin-bottom:16px}
+#wrap{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(300px,1fr);gap:20px}
+#screen{position:relative;aspect-ratio:16/9;background:black;overflow:hidden;border-radius:10px}
+video{display:block;width:100%;height:100%}
+button,select,a{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+button,select{background:#133943;border:none;border-radius:8px;padding:6px 10px;font-size:.9rem;font-weight:600}
+button:hover,a:hover{color:#ffda80;background:#20525c}
+#play,[aria-pressed=true],#chapters [aria-current=true]{background:var(--accent);color:#08272d}
+:focus-visible{outline:3px solid #69f4ff;outline-offset:2px}
+[hidden]{display:none!important}
+#timeline{width:100%;height:30px;margin:0;accent-color:var(--accent);cursor:pointer}
+#meta,#keys,#chapters,#choices{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+#meta{margin-top:9px;justify-content:space-between;font-size:.9rem}output{font-variant-numeric:tabular-nums}
+#keys button,#chapters button,#choices button{flex:auto}
+#keys button{padding:5px 7px}
+#chapters{margin-top:9px}#chapters button{font-size:.8rem;background:transparent;border:1px solid #42636a}
+#chapters [aria-current=true]{border-color:var(--accent)}
+#pick{width:100%;display:none;margin-top:6px}
+aside{background:#0e3038;padding:18px;border-radius:12px;align-self:start}
+h2{font:normal 1.6rem Georgia;margin:6px 0 12px}p{margin:8px 0}
+#detail{margin-top:12px}a{color:var(--accent);font-size:.88rem}
+#pins button{position:absolute;transform:translate(-50%,-50%);width:44px;height:44px;padding:0;border-radius:100%;background:transparent}
+#pins button:before{content:"";display:block;width:23px;height:23px;border:3px solid #ffac38;box-shadow:0 0 0 2px #012b36,0 0 0 4px #fff9;border-radius:50%}
+#pins button[aria-pressed=true]:before{border-color:#fff;box-shadow:0 0 0 4px #e35c00,0 0 0 6px #132f38}
+@media(prefers-reduced-motion:no-preference){#pins button[aria-pressed=true]:before{animation:select .48s ease-out}@keyframes select{from{transform:scale(1.65)}}}
+@media(max-width:840px) and (orientation:portrait), (max-width:610px){
+#wrap{display:block}main{max-width:630px}header{margin-bottom:10px}aside{padding:12px;margin-top:10px}#chapters{display:none}#pick{display:block}#keys button{font-size:.8rem}h2{font-size:1.27rem;margin:4px 0 7px}#detail{font-size:.92rem}small,#info,output{font-size:.76rem}}
+@media(max-height:500px) and (min-width:611px){header{display:none}main{padding:6px}#wrap{grid-template-columns:1.6fr 1fr;gap:8px}#screen{max-height:calc(100dvh - 174px);margin:auto;width:min(100%,calc((100dvh - 174px)*1.77778))}#keys button{font-size:.78rem}#chapters{display:none}#pick{display:block}aside{padding:9px;font-size:.85rem}h2{font-size:1.25rem}}
+#track{position:relative;display:flex}#ticks{position:absolute;inset:0 8px;pointer-events:none}#ticks i{position:absolute;width:2px;height:12px;top:9px;background:#102831;box-shadow:1px 0 #fff}
+@media(max-width:400px){header small{font-size:.72rem}header{margin-bottom:6px}#info{display:none}#panel h2{display:none}#choices button{font-size:.82rem}#panel{padding:9px}#detail{margin-top:6px}#source{font-size:.8rem}}
+@media(max-height:600px) and (max-width:610px){header{display:none}#meta{margin:0;font-size:.75rem}#hint{font-size:.85rem}#screen{max-width:280px;margin:auto}#detail{font-size:.84rem}}
+</style></head><body><main>
+<header><h1>@@TITLE@@</h1><small>@@NOTE@@</small></header>
+<div id="wrap"><section aria-label="Film">
+<div id="screen"><video controls playsinline preload="auto" @@POSTER@@>@@MEDIA@@</video><div id="pins"></div></div>
+<div id="controls" hidden>
+<div id="meta"><strong id="where"></strong><output id="timer" aria-live="off"></output></div>
+<div id="track"><div id="ticks"></div><input id="timeline" type="range" min="0" max="1" step=".01" value="0" aria-label="Film position"></div>
+<div id="keys"><button id="prev" aria-label="Previous chapter">‹ Prev</button><button id="back" aria-label="Back five seconds">−5s</button><button id="play">Play</button><button id="next5" aria-label="Forward five seconds">+5s</button><button id="next" aria-label="Next chapter">Next ›</button></div>
+<nav id="chapters" aria-label="Chapters"></nav><select id="pick" aria-label="Choose a chapter"></select></div></section>
+<aside id="panel" hidden><small id="info">EXPLORE THIS SCENE</small><h2 id="heading"></h2><div id="choices"></div>
+<p id="hint">Choose a detail above, or tap a ring when it appears in the film.</p>
+<div id="detail" hidden><p id="text" aria-live="polite"></p><a target="_blank" rel="noopener noreferrer" id="source"></a><br><button id="close">Return to film</button></div><button id="try" hidden></button></aside></div>
+<p id="error" role="alert"></p><details id="notes"><summary>Read the film in text</summary>@@NOTES@@</details></main>@@SCENE@@
+<script>
+@@JS@@
+const chapters=@@DATA@@,q=id=>document.getElementById(id),v=document.querySelector('video');
+let state,api,inspectItem=(c,t)=>api.inspect(t);
+function btn(parent,label,action){
+ const b=document.createElement('button');b.textContent=label;b.onclick=action;q(parent).append(b);return b
+}
+const stamp=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+chapters.forEach((c,i)=>{btn('chapters',c.title,()=>api.jump(i));q('pick').add(new Option((i+1)+' · '+c.title,i))});
+function render(s){
+ const c=chapters[s.index],a=s.item,changed=!state||s.index!==state.index;
+ if(changed){
+  q('pick').value=s.index;
+  q('where').textContent=(s.index+1)+' / '+chapters.length+'  ·  '+c.title;
+  q('heading').textContent=c.title;
+  Array.from(q('chapters').children).forEach((b,i)=>b.setAttribute('aria-current',String(i===s.index)));
+  q('choices').replaceChildren();q('pins').replaceChildren();
+  c.items.forEach(t=>{
+   btn('choices',t.label,()=>inspectItem(c,t));
+   let b=btn('pins','',()=>inspectItem(c,t));b.setAttribute('aria-label',t.label);
+   b.style.left=t.x+'%';b.style.top=t.y+'%'
+  });
+ }
+ if(changed||state.item!==a){
+  q('detail').hidden=!a;q('hint').hidden=!!a||!c.items.length;q('pins').hidden=!a;
+  for(const id of ['choices','pins'])Array.from(q(id).children).forEach((b,i)=>{
+    b.setAttribute('aria-pressed',String(a===c.items[i]));
+    if(id==='pins')b.hidden=!a||a.at!==c.items[i].at
+  });
+  if(a){
+   q('text').textContent=a.detail;q('source').href=a.url;q('source').textContent=a.source+' (online)';
+  }
+ }
+ if(s.duration&&(!state||s.duration!==state.duration)){
+  q('ticks').replaceChildren();
+  for(const c of chapters.slice(1)){
+   const mark=document.createElement('i');mark.style.left=c.start/s.duration*100+'%';q('ticks').append(mark)
+  }
+  if(chapters.some(c=>c.start>=s.duration||c.items.some(t=>t.at>=s.duration)))q('error').textContent='Check the chapter times against this film. Some are outside its duration.'
+ }
+ q('timeline').max=s.duration||1;q('timeline').value=s.time;
+ q('timer').textContent=stamp(s.time)+' / '+stamp(s.duration);
+ q('play').textContent=s.playing?'Pause':a?'Resume':v.ended?'Replay':'Play';
+ let visible=false;
+ Array.from(q('pins').children).forEach((b,i)=>{
+  const t=c.items[i];
+  b.hidden=a?t.at!==a.at:!(s.time>=t.at&&s.time<t.until);
+  if(!b.hidden)visible=true;
+ });
+ q('pins').hidden=!visible;
+ state=s
+}
+api=mountChapters(v,chapters,render);
+v.controls=false;
+function playbackResult(ok){
+ if(!ok&&v.paused&&!state.item&&!v.error)q('error').textContent='Playback stopped. Choose Play to try again or read the film in text.';
+}
+v.addEventListener('playing',()=>q('error').textContent='');
+q('controls').hidden=false;q('panel').hidden=false;
+q('notes').hidden=false;
+q('play').onclick=()=>{if(state.playing)api.pause();else api.play().then(playbackResult)};
+q('prev').onclick=()=>api.jump(Math.max(0,state.index-1));
+q('next').onclick=()=>api.jump(Math.min(chapters.length-1,state.index+1));
+q('back').onclick=()=>api.skip(-5);q('next5').onclick=()=>api.skip(5);
+q('timeline').oninput=e=>api.seek(Number(e.target.value));
+q('pick').onchange=e=>api.jump(Number(e.target.value));
+q('close').onclick=()=>{api.close();q('play').focus({preventScroll:true})};
+v.onclick=()=>q('play').click();
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&state.item)q('close').click()});
+function problem(){
+ document.dispatchEvent(new Event('aes-media-error'));
+ q('panel').hidden=true;q('error').textContent='This film could not load. Open the notes below or try another browser.';q('notes').hidden=false;q('notes').open=true;v.controls=true;q('controls').hidden=true}
+v.addEventListener('error',problem);if(v.error)problem();
+for(const el of v.querySelectorAll('source'))el.addEventListener('error',()=>{if(el===v.lastElementChild&&v.readyState===0)problem()});
+@@CONNECT@@
+</script></body></html>

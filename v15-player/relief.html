@@ -1,0 +1,128 @@
+<div id="relief" role="group" aria-label="Illustrative split of a fuel adjustment increase">
+<style>
+#relief{--r-ink:#0d2e36;--r-teal:#006d63;--r-gold:#f3be60;--r-red:#a53f1d;--r-paper:#f8f5e8;color:var(--r-ink);background:var(--r-paper);font:1rem/1.35 system-ui,sans-serif;min-width:0;max-width:860px;margin-inline:auto;padding:clamp(10px,2.2vw,20px);box-sizing:border-box;container-type:inline-size;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#relief *{box-sizing:border-box}
+#relief [hidden]{display:none!important}
+#relief button{font:inherit;cursor:pointer;appearance:none;margin:0;color:inherit;min-height:44px;touch-action:manipulation;text-transform:none;letter-spacing:normal}
+#relief :focus-visible{outline:3px solid #9f381b;outline-offset:3px}
+#relief .r-amount{display:flex;align-items:center;justify-content:space-between;gap:4px 10px;flex-wrap:wrap;font-weight:650}
+#relief .r-amount small{display:block;font:500 .82rem/1.2 system-ui;color:#395351}
+#relief .r-amount b{color:var(--r-teal);font-weight:750;font-size:1.23rem}
+#relief input[type=range]{display:block;width:100%;height:44px;margin:0;padding:0;accent-color:var(--r-teal);cursor:pointer}
+#relief .r-extremes{display:flex;justify-content:space-between;color:#465a56;font-size:.82rem;margin-top:-7px}
+#relief .r-split{display:block;width:100%;height:35px;margin:-5px 0 5px;overflow:visible}
+#relief .r-split path{stroke:var(--r-teal);fill:none;stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-linecap:round}
+#relief .r-split path:first-child{stroke:var(--r-red)}
+#relief .r-sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(9px,2vw,18px)}
+#relief .r-side{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:9px 3px 12px;border:2px solid transparent;border-radius:10px;background:#ffebbd;color:var(--r-ink)}
+#relief #relief-government{background:#d5e9dd}
+#relief .r-side[aria-pressed=true]{border-color:var(--r-ink);box-shadow:0 0 0 1px var(--r-ink)}
+#relief .r-side:hover{border-color:var(--r-teal)}
+#relief .r-side svg{width:74%;height:clamp(76px,24cqi,110px);display:block;margin:0 auto}
+#relief .r-name{font-size:.99rem;font-weight:660;line-height:1.25;text-align:center}
+#relief .r-price{font:700 clamp(1.52rem,6.8cqi,2rem)/1.1 Georgia,serif;color:var(--r-ink)}
+#relief .r-hint{display:block;position:absolute;right:7px;top:7px;width:21px;height:21px;line-height:21px;font-family:Georgia,serif;font-style:italic;font-weight:700;background:#fffaf0;color:var(--r-ink);border-radius:50%;box-shadow:0 0 0 1px #16333955}
+#relief .r-side[aria-pressed=true] .r-hint{color:white;background:var(--r-ink)}
+#relief .r-note{font-size:.93rem;line-height:1.42;margin:12px 0 10px;max-width:none}
+#relief .r-tools{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+#relief .r-tools button{padding:8px 16px;font-size:.94rem;font-weight:650;background:none;border:1px solid var(--r-teal);color:var(--r-teal);border-radius:6px}
+#relief .r-tools button:first-child{background:var(--r-teal);color:white}
+#relief .r-tools button:hover{box-shadow:0 0 0 1px var(--r-teal)}
+#relief .r-live{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@container(max-width:360px){#relief .r-name{font-size:.9rem}#relief .r-amount{font-size:.95rem}#relief .r-amount b{font-size:1.05rem}#relief .r-side svg{margin-top:6px}#relief .r-tools button{padding-inline:12px}#relief .r-note{font-size:.88rem}}
+@media(max-height:510px) and (orientation:landscape){
+ #relief{padding:7px 10px}
+ #relief .r-amount,#relief .r-amount b{font-size:.96rem}
+ #relief input[type=range]{height:34px}
+ #relief .r-extremes{font-size:.78rem;margin-top:-6px}
+ #relief .r-split{height:17px;margin:-8px 0 4px}
+ #relief .r-side{padding:3px;gap:1px}
+ #relief .r-side svg{height:clamp(48px,calc(50vh - 110px),90px);margin:0}
+ #relief .r-price{font-size:1.31rem}
+ #relief .r-name{font-size:.88rem}
+ #relief .r-note{font-size:.88rem;line-height:1.26;margin:6px 0}
+ #relief .r-tools button{padding:5px 12px;font-size:.91rem}
+}
+@media(prefers-reduced-motion:no-preference){
+ #relief.r-play .r-split path{animation:r-branch .68s ease-out both}
+ #relief.r-play .r-side svg{animation:r-rise .74s .33s cubic-bezier(.25,.9,.38,1.2) both}
+ #relief.r-play .r-price{animation:r-glow .86s .6s ease-out both}
+ #relief .r-side[aria-pressed=true] svg{animation:r-emphasise .42s ease-out}
+ @keyframes r-branch{from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}
+ @keyframes r-rise{from{transform:translateY(7px) scale(.8);opacity:.42}to{transform:none;opacity:1}}
+ @keyframes r-glow{0%,100%{transform:none}40%{transform:scale(1.09);color:#87381b}}
+ @keyframes r-emphasise{50%{transform:translateY(-4px)}}
+}
+#relief .r-note{min-height:2.84em}
+@media(min-height:511px) and (max-width:560px){#relief .r-note{min-height:4.26em}}
+@media(max-height:350px) and (orientation:landscape){#relief .r-split{height:10px}#relief .r-note{margin:4px 0;min-height:2.52em}#relief .r-side svg{height:44px}}
+</style>
+<label class="r-amount" for="relief-rise"><span>Illustrative rise<small>Three-month proposal</small></span><b id="relief-value">BBD $20</b></label>
+<input type="range" id="relief-rise" min="0" max="100" value="20" step="1" aria-describedby="relief-note" hidden>
+<div class="r-extremes" aria-hidden="true" hidden><span>$0</span><span>$100</span></div>
+<svg class="r-split" viewBox="0 0 400 35" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M200 1V6Q200 14 186 14H108Q98 14 98 25V33"/><path pathLength="1" d="M200 1V6Q200 14 214 14H292Q302 14 302 25V33"/></svg>
+<div class="r-sides">
+<button class="r-side" id="relief-house" type="button" aria-pressed="false" disabled>
+<span class="r-hint" aria-hidden="true" hidden>i</span>
+<svg viewBox="-132 -165 264 240" aria-hidden="true">
+<rect x="-94" y="-38" width="188" height="98" fill="#006d63"/>
+<path fill="#fff9e8" d="M-64 -21h38v39h-38zM-16 -22h32v40h-32z"/>
+<path fill="#0d2e36" d="M34 -19h36v79H34z"/><circle cx="42" cy="24" r="3" fill="#f3be60"/>
+<path d="M-110 -38L-63 -97H65L112 -38Z" fill="#a53f1d"/><path d="M-106 -38L-63 -97L-21 -38Z" fill="#f3be60"/><path d="M-93 -38L-63 -79L-32 -38Z" fill="#0d2e36"/>
+<path d="M-120 59H122" stroke="#0d2e36" stroke-width="6" stroke-linecap="round"/><path d="M0 -128v-24 M-19 -118l-14 -15 M20 -118l14 -15" stroke="#a53f1d" stroke-width="5" stroke-linecap="round" fill="none"/>
+</svg>
+<span class="r-name">Customer</span><span class="r-price">$10.00</span>
+</button>
+<button class="r-side" id="relief-government" type="button" aria-pressed="false" disabled>
+<span class="r-hint" aria-hidden="true" hidden>i</span>
+<svg viewBox="-132 -165 264 240" aria-hidden="true">
+<path d="M0 -95V-154" stroke="#0d2e36" stroke-width="5"/><path d="M2 -154H48L37 -140L48 -128H2Z" fill="#a53f1d"/>
+<path d="M-110 -50L0 -105L110 -50V-39H-110Z" fill="#0d2e36"/>
+<circle cx="0" cy="-67" r="13" fill="#f3be60"/>
+<path d="M-89 -35h22v74h-22z M-37 -35h22v74h-22z M15 -35h22v74H15z M67 -35h22v74H67z" fill="#006d63"/>
+<path d="M-100 37h200V48h-200z M-112 48h224V58h-224z" fill="#0d2e36"/>
+<path d="M-120 59H122" stroke="#0d2e36" stroke-width="6" stroke-linecap="round"/>
+</svg>
+<span class="r-name">Government</span><span class="r-price">$10.00</span>
+</button>
+</div>
+<p id="relief-note" class="r-note">The three-month proposal would split the fuel adjustment increase above March 2026. <span hidden>Select a picture for details.</span></p>
+<div class="r-tools" hidden><button id="relief-replay" type="button">Replay split</button><button id="relief-reset" type="button">Reset</button></div>
+<div class="r-live" role="status" aria-atomic="true"></div>
+<script>
+(()=>{
+ 'use strict';
+ const root=document.getElementById('relief'),get=sel=>root.querySelector(sel),input=get('#relief-rise'),keys=['house','government'],buttons=keys.map(k=>get('#relief-'+k));
+ const price=each=>'$'+each.toFixed(2);
+ let active='';
+ function explain(){
+  const share=price(input.valueAsNumber/2),note=get('#relief-note');
+  if(active==='house')note.textContent='The customer would pay '+share+' extra. Only the rise in the fuel adjustment above March 2026 is split.';
+  else if(active==='government')note.textContent='Government would cover '+share+' of the rise in the fuel adjustment above March 2026.';
+  else note.textContent='The three-month proposal would split the fuel adjustment increase above March 2026. Select a picture for details.';
+ }
+ function render(){
+  const n=input.valueAsNumber;
+  if(!Number.isInteger(n)||n<0||n>100)return;
+  get('#relief-value').textContent='BBD $'+n;
+  input.setAttribute('aria-valuetext',n+' Barbados dollars, '+price(n/2)+' each');
+  for(const btn of buttons)btn.querySelector('.r-price').textContent=price(n/2);explain();
+ }
+ function replay(){
+  root.classList.remove('r-play');void root.offsetWidth;root.classList.add('r-play');
+  get('.r-live').textContent='BBD $'+input.value+' increase. '+buttons.map(b=>b.innerText.replace(/\s+/g,' ').replace(/^i /,'')).join('. ');
+ }
+ window.aesShow=window.reliefShow=key=>{active=key;explain();buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(keys[i]===key)))};
+ buttons.forEach((b,i)=>{
+  b.disabled=false;
+  b.querySelector('.r-hint').hidden=false;
+  b.onclick=()=>{root.classList.remove('r-play');window.reliefShow(keys[i]);if(typeof window.aesSelect==='function')window.aesSelect(keys[i])};
+ });
+ input.oninput=()=>{root.classList.remove('r-play');render()};
+ get('#relief-replay').onclick=replay;
+ get('#relief-reset').onclick=()=>{input.value=20;render();replay()};
+ for(const sel of ['.r-tools','.r-extremes','.r-note span','#relief-rise'])get(sel).hidden=false;
+ render();replay()
+})();
+</script>
+</div>

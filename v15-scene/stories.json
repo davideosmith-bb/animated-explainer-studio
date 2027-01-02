@@ -1,0 +1,5 @@
+{
+"island":{"title":"Midnight over Barbados","prompt":"Light the lighthouse","object":"lighthouse","message":"May every light you share find its way home.","duration":6200,"accent":"#ffe4a0","back":"#08152e"},
+"lantern":{"title":"A Wish Carried on the Wind","prompt":"Release the lantern","object":"lantern","message":"May your hopes travel further than you dream.","duration":6500,"accent":"#ffe1a0","back":"#072f40"},
+"clock":{"title":"The Clockmaker’s Invitation","prompt":"Wind the star","object":"golden star","message":"May you find time for what matters most.","duration":6300,"accent":"#ffdf9c","back":"#08141e"}
+}

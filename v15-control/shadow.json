@@ -1,0 +1,28 @@
+{
+  "model": "shadow",
+  "title": "How much shorter is the shadow?",
+  "label": "Sun elevation",
+  "why": "Why does the shadow shrink?",
+  "explanation": [
+    "A vertical 2 m post stands on level ground. At 45° above the horizon, sunlight reaches the ground 2 m away. At 60° that distance is about 1.15 m. At 63.4° it is about 1 m.",
+    "A steeper ray reaches the ground sooner. Divide the height by the tangent of the elevation to find the length. Doubling the slope halves the length. The angle itself does not double."
+  ],
+  "min": 45,
+  "max": 63.4,
+  "step": 0.1,
+  "start": 45,
+  "presets": [
+    [
+      "60°",
+      60
+    ],
+    [
+      "63.4°",
+      63.4
+    ],
+    [
+      "Reset",
+      45
+    ]
+  ]
+}

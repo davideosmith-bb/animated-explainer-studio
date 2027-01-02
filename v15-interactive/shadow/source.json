@@ -1,0 +1,7 @@
+{
+ "title":"The changing shadow",
+ "scenes":[
+ {"id":"low","title":"A long shadow","duration":5,"description":"On level ground, a vertical 2 m post casts a 2 m shadow when the Sun is 45 degrees above the horizon.","from":45,"to":45},
+ {"id":"high","title":"Same post, less shade","duration":5,"description":"At about 63.4 degrees above the horizon, the same post casts a 1 m shadow. A steeper ray reaches the ground sooner.","from":45,"to":63.43494882292201}
+ ]
+}

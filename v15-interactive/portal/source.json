@@ -1,0 +1,9 @@
+{
+  "title":"The library portal test",
+  "scenes":[
+    {"id":"report","state":0,"duration":4.5,"title":"Is the library portal down?","description":"One laptop cannot open the page. How far does the problem reach?"},
+    {"id":"compare","state":1,"duration":6,"title":"Try a second laptop","description":"Open the same library page on both laptops using the same Wi-Fi."},
+    {"id":"isolate","state":2,"fallback":"On the same Wi-Fi, the library page loads on A but fails on B. Compare their Wi-Fi settings before assuming an outage.","duration":6,"title":"Check laptop B first","description":"The library page loads on A. Compare B’s Wi-Fi settings with A’s before assuming an outage."},
+    {"id":"confirm","state":3,"duration":5,"title":"Repeat the original test","description":"After reconnecting B, reload the library page. Both laptops can now open it."}
+  ]
+}

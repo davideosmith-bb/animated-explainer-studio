@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__title__</title>
+<style>
+*{box-sizing:border-box}body{overflow-wrap:anywhere;margin:0;background:#fff4db;color:#192c39;font:1.05rem/1.5 system-ui,sans-serif}main{max-width:920px;margin:auto}svg{display:block;width:100%;height:auto}
+section,details{padding:14px 5%}section{background:#192c39;color:#fff4db}
+input{display:block;width:100%;margin:0;height:46px;accent-color:#ffce72}
+#buttons{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:10px}
+button{border:0;background:#ffce72;color:#192c39;padding:8px;min-height:46px;font:inherit;font-weight:650;border-radius:6px;cursor:pointer}
+output{display:block;margin-bottom:12px;font-variant-numeric:tabular-nums}
+summary{cursor:pointer;font-weight:bold;padding:9px 0}button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2px}summary:focus-visible{outline:3px solid #006f65}
+#notice,h1{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:679px){main{max-width:420px}section{padding:12px 5%}}
+</style>
+<main><h1>__title__</h1>
+<div id="drawing" aria-hidden="true">__static__</div>
+<p id="error" role="status" hidden>Controls unavailable. Read the explanation below.</p>
+<section hidden id="panel" aria-label="Explore">
+<label for="input">__label__</label> · <b id="value"></b>
+<input type="range" id="input">
+<output id="readout" for="input" aria-live="off"></output><div role="status" id="notice"></div>
+<div id="buttons"></div>
+</section>
+<details open id="notes"><summary>__why__</summary>
+<p>__a__</p><p>__b__</p></details>
+</main>
+<script>
+__app__
+</script><script>
+__controller__
+</script></html>

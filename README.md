@@ -1,10 +1,31 @@
-# Animated Explainer Studio 1.4.0
+# Animated Explainer Studio 1.5.0
 
-**The Opportunity Lab · Presentation components and web-native animation**
+**The Opportunity Lab · Interactive explainers and dynamic data**
 
 Use a capable AI assistant to turn a source, brief or dataset into an animated explanation. Keep the code and assets so you can revise the story later. This skill includes production guidance, example renderers and tools for checking and preserving projects. The host supplies the AI and execution environment.
 
 [Watch the 12-second example](https://aes.opportunitylab.co/shortlist.mp4) · [Send feedback](https://www.instagram.com/the_opportunity_lab/)
+
+## Choose an interaction
+
+**Optional interactive audio.** Ask what needs to be heard. Reuse authorised recordings and cue sheets. Check whether an existing film already carries the voice. Keep separate tracks when viewers need independent controls. Follow v15-audio/README.md to embed local narration, captions, effects and a background track. Require a viewer gesture for sound. Test interruption, silence, focus and transcript access. Recheck spoken claims, timings and captions after data revisions. Preserve the original silent path. Never spend credits or send recordings to a provider without approval.
+
+**From film to exploration.** When viewers need to test an assumption, reuse the movie and give one chapter an editable illustration. Start with the question, then identify what can change, which quantities must stay consistent and what the viewer should discover. See v15-player/README.md. Keep the original playhead, give the viewer a way back, test source links and disclose any reconstructed artwork. A local HTML fragment is executable code. Review it before packaging. Keep simple playback available.
+
+**Interactive scene.** For a greeting or object-triggered reveal, see v15-scene/README.md. Define the invitation, the object, the chain of changes and the resting state. Offer an equivalent button, stable stage, replay and reduced motion. Preview names as text. Sharing needs explicit user action. Keep the output private. For multi-scene films, use v15-player/README.md to map chapter times and object positions to supported explanations. Check whole-animation pause, source return and replay.
+
+**Article delivery.** Check the diagram at intermediate scroll positions in both directions, including after opening a question. For campus builds with --article, open OUTPUT/article.html for reading and OUTPUT/delivery/index.html for steps. In a new commission, clearly distinguish fixed examples from live amounts. Parent-page scrolling is experimental and is excluded from this package. Offer the standalone article when the host environment is unknown.
+
+## Build with 1.5.0
+
+No project conversion or new runtime service is required.
+
+- Use [interactive steps](v15-interactive/README.md) for a reviewed native SVG explanation. Compare the portal and shadow examples. Supply the step descriptions and choose when each observation is supported by the drawing.
+- Use [local data revision](v15-data/README.md) for the fictional room-hours example. Check rankings, ties, coverage, capacity, dated credits and editorial warnings. The calculation model is specific to room-hours.
+- Use Python 3.11 or later for the new web examples. The optional movie path retains existing capture dependencies. Previously supported routes remain available. Select --view article for reading-led progression or --article for the campus workflow.
+- Use [direct manipulation](v15-control/README.md) to explore one meaningful quantity with a reviewed drawing, presets and reset.
+- Run python -B scripts/check_install.py and python -B v10-integration/integration.py regression NEW_REPORT.json --timeout 180 on a clean copy. For a rollback return to the original installation and snapshots.
+
 
 ## Choose a story and a visual treatment
 
@@ -22,9 +43,11 @@ If a clip is missing, ask the Studio to preserve completed scenes, report outsta
 
 Use the [component guide](v14-components/README.md) to try the bundled fictional fare example. Keep production code alongside the editable source. Run only reviewed templates. No platform, hosted service or second agent is required. Older projects retain their existing renderers. A saved movie alone cannot supply editable layers.
 
-Extract the release ZIP into a fresh private folder. Verify the checksum against the published release checksum, compare versions in SKILL.md and manifest.json, and run `python3 scripts/check_install.py` from that folder. To roll back, return to the separate prior installation and original project snapshot.
+## Installation
 
-## Install with the Skills CLI
+Extract the [release ZIP](https://github.com/davideosmith-bb/animated-explainer-studio/releases/tag/v1.5.0) into a fresh folder. Verify the checksum against the published SHA256SUMS.txt, compare versions in SKILL.md and manifest.json, and run `python3 scripts/check_install.py` from that folder. To roll back, return to the separate prior installation and original project snapshot.
+
+### Install with the skills CLI
 
 From a project with Node.js and npm, review the source and run
 
@@ -56,7 +79,7 @@ For a portrait of your own family, pet or home, provide clear photos and identif
 
 ## Start with a working example
 
-Confirm that SKILL.md and manifest.json both identify 1.4.0.
+Confirm that SKILL.md and manifest.json both identify 1.5.0.
 
 - In a file-enabled ChatGPT or Claude session with code execution, attach the ZIP if allowed. Ask the assistant to unpack it in a fresh workspace and read SKILL.md. For a custom skill importer, follow its folder requirements. If it requires a parent directory, put the contents inside animated-explainer-studio and zip that folder.
 - In a coding agent such as Codex or Claude Code, unpack into a new project directory. Open that directory and ask the agent to read SKILL.md. This works as a project brief without a global install.
