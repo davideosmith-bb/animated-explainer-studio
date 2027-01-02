@@ -1,0 +1,28 @@
+{
+  "model": "wheels",
+  "title": "Which wheel turns more?",
+  "label": "Distance travelled",
+  "why": "Why do the counts differ?",
+  "explanation": [
+    "Both wheels roll without slipping. One full turn travels one circumference. The smaller wheel has half the diameter, so it makes twice as many turns over the same distance.",
+    "At halfway the large wheel has made half a turn and the smaller one has made one. At the finish the large wheel has made one turn and the smaller one has made two. The dots count completed turns."
+  ],
+  "min": 0,
+  "max": 100,
+  "step": 1,
+  "start": 0,
+  "presets": [
+    [
+      "Halfway",
+      50
+    ],
+    [
+      "Finish",
+      100
+    ],
+    [
+      "Reset",
+      0
+    ]
+  ]
+}

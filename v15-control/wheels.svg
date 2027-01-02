@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, Liberation Sans, sans-serif">
+ <rect width="100%" height="100%" fill="#FFF4DB"/><text x="62" y="48" font-size="23" text-anchor="start" fill="#BC421E" font-weight="700">ROLLING WITHOUT SLIPPING</text><text x="62" y="123" font-size="66" text-anchor="start" fill="#192C39" font-weight="700">Which wheel turns more?</text><text x="62" y="167" font-size="30" text-anchor="start" fill="#192C39" font-weight="400">Both wheels travel the same distance.</text><path d="M165 407H849.8671984825748" stroke="#9C9687" stroke-dasharray="4 7" stroke-width="4"/>
+   <path d="M165 407H165" stroke="#BC421E" stroke-width="6"/>
+   <g transform="translate(165 298) rotate(0)">
+   <circle r="109" fill="#BC421E"/>
+   <circle r="93.74" fill="none" stroke="#FFF4DB" stroke-opacity=".42" stroke-width="2"/>
+   <path d="M0 0V109" stroke="#fff" stroke-width="10"/>
+   <circle r="15.260000000000002" fill="#fff"/><circle r="6.54" fill="#192C39"/></g><path d="M165 411v16" stroke="#BC421E" stroke-width="3"/><path d="M849.8671984825748 411v16" stroke="#BC421E" stroke-width="3"/><text x="1005" y="283" font-size="31" text-anchor="start" fill="#BC421E" font-weight="700">Large wheel</text><text x="1005" y="338" font-size="38" text-anchor="start" fill="#192C39" font-weight="700">0 full turns</text><path d="M165 557H849.8671984825748" stroke="#9C9687" stroke-dasharray="4 7" stroke-width="4"/>
+   <path d="M165 557H165" stroke="#006F65" stroke-width="6"/>
+   <g transform="translate(165 502.5) rotate(0)">
+   <circle r="54.5" fill="#006F65"/>
+   <circle r="46.87" fill="none" stroke="#FFF4DB" stroke-opacity=".42" stroke-width="2"/>
+   <path d="M0 0V54.5" stroke="#fff" stroke-width="10"/>
+   <circle r="7.630000000000001" fill="#fff"/><circle r="3.27" fill="#192C39"/></g><path d="M165 561v16" stroke="#006F65" stroke-width="3"/><path d="M507.4335992412874 561v16" stroke="#006F65" stroke-width="3"/><path d="M849.8671984825748 561v16" stroke="#006F65" stroke-width="3"/><text x="1005" y="485" font-size="31" text-anchor="start" fill="#006F65" font-weight="700">Small wheel</text><text x="1005" y="540" font-size="38" text-anchor="start" fill="#192C39" font-weight="700">0 full turns</text><path d="M62 612 H1218" stroke="#192C39" stroke-width="2"/><text x="62" y="677" font-size="37" text-anchor="start" fill="#192C39" font-weight="600">Watch the white marks. Count each return to the ground.</text></svg>
