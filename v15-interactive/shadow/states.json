@@ -1,0 +1,4 @@
+[
+ {"id":"trace","scene":"low","at":4,"title":"Follow the light","observation":"The vertical post is 2 m tall. At a Sun elevation of 45°, its shadow is also 2 m long.","question":"Why do the two lengths match?","answer":"The post and level ground meet at a right angle. The light ray makes a 45° angle with the ground, so the two short sides of the triangle are equal."},
+ {"id":"compare","scene":"high","at":4,"title":"Raise the Sun","observation":"With the Sun about 63.4° above the horizon, the post is still 2 m tall. The shadow is now 1 m long.","question":"Did the Sun’s angle double?","answer":"No. The slope of the light ray doubled. It now drops two metres for each metre it travels horizontally. The model assumes level ground and a vertical post."}
+]
