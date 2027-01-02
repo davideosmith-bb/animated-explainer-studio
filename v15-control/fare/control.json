@@ -1,0 +1,9 @@
+{
+ "model":"fare",
+ "title":"Who pays for one journey?",
+ "label":"Public contribution per journey",
+ "why":"What changes when the rider pays less?",
+ "explanation":["This illustrative journey costs BBD $5. At the starting setting only, the public fund pays BBD $2 and the rider pays BBD $3. When controls are available, Reset restores this split. Every extra dollar from the fund reduces the rider’s payment by one dollar.","At 100 journeys, that extra dollar per trip costs the fund BBD $100. This example holds the number of journeys fixed. The figures are fictional."],
+ "min":0,"max":5,"step":0.25,"start":2,
+ "presets":[["No subsidy",0],["Equal shares",2.5],["Full subsidy",5],["Reset",2]]
+}
